@@ -1,0 +1,94 @@
+{% extends 'base.html' %}
+{% block title %}Prediction History{% endblock %}
+{% block page_title %}Prediction History{% endblock %}
+
+{% block content %}
+
+<!-- ── Filter Bar ── -->
+<div class="filter-bar">
+  <span style="font-size:.85rem; color:#666; font-weight:600;">Filter:</span>
+  <a href="{% url 'history' %}"
+     class="filter-btn {% if not strategy_filter %}active{% endif %}">All</a>
+  {% for s in strategies %}
+  <a href="{% url 'history' %}?strategy={{ s }}"
+     class="filter-btn {% if strategy_filter == s %}active{% endif %}">{{ s }}</a>
+  {% endfor %}
+</div>
+
+<div class="card">
+  <div class="card-title">
+    📋 All Predictions
+    {% if strategy_filter %}
+      <span style="font-size:.8rem; color:#999; font-weight:400;">
+        — filtered by <b>{{ strategy_filter }}</b>
+      </span>
+    {% endif %}
+  </div>
+
+  {% if records %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Date & Time</th>
+          <th>Raw Material</th>
+          <th>Process</th>
+          <th>Waste Type</th>
+          <th>Waste Qty (kg)</th>
+          <th>Hazardous</th>
+          <th>Recyclable</th>
+          <th>Strategy</th>
+          <th>Confidence</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in records %}
+        <tr>
+          <td style="color:#999;">{{ r.id }}</td>
+          <td style="white-space:nowrap;">{{ r.created_at|date:"d M Y" }}<br>
+            <small style="color:#999;">{{ r.created_at|time:"H:i" }}</small>
+          </td>
+          <td>{{ r.raw_material }}</td>
+          <td>{{ r.production_process }}</td>
+          <td>{{ r.waste_type }}</td>
+          <td>{{ r.waste_quantity_kg }}</td>
+          <td>{% if r.hazardous %}<span style="color:#b71c1c;">⚠️ Yes</span>{% else %}No{% endif %}</td>
+          <td>{% if r.recyclable %}<span style="color:#2e7d32;">✅ Yes</span>{% else %}No{% endif %}</td>
+          <td>
+            <span class="badge badge-{{ r.predicted_strategy }}">
+              {{ r.predicted_strategy }}
+            </span>
+          </td>
+          <td>
+            <span style="font-weight:600;">{{ r.confidence }}%</span>
+          </td>
+          <td>
+            <a href="{% url 'delete_record' r.id %}"
+               class="btn btn-danger btn-sm"
+               onclick="return confirm('Delete this record?')">🗑️</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div style="text-align:center; padding:50px 20px; color:#999;">
+    <div style="font-size:2.5rem; margin-bottom:12px;">📭</div>
+    <p>No predictions found{% if strategy_filter %} for <b>{{ strategy_filter }}</b>{% endif %}.</p>
+    <a href="{% url 'predict' %}" class="btn btn-primary" style="margin-top:14px;">
+      🔮 Make First Prediction
+    </a>
+  </div>
+  {% endif %}
+</div>
+
+{% if records %}
+<div style="text-align:right; margin-top:-10px; margin-bottom:20px;">
+  <a href="{% url 'predict' %}" class="btn btn-primary">+ New Prediction</a>
+</div>
+{% endif %}
+
+{% endblock %}

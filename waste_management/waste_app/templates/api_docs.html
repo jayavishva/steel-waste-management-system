@@ -1,0 +1,203 @@
+{% extends 'base.html' %}
+{% block title %}API Documentation{% endblock %}
+{% block page_title %}REST API Documentation{% endblock %}
+
+{% block content %}
+<style>
+  .endpoint { background:#fff; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,.08);
+              padding:20px 24px; margin-bottom:18px; }
+  .ep-header { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
+  .method { padding:4px 12px; border-radius:20px; font-size:.78rem; font-weight:700;
+            font-family:monospace; }
+  .GET    { background:#e8f5e9; color:#2e7d32; }
+  .POST   { background:#e3f2fd; color:#1565c0; }
+  .DELETE { background:#ffebee; color:#b71c1c; }
+  .PUT    { background:#fff3e0; color:#e65100; }
+  .ep-path { font-family:monospace; font-size:.95rem; font-weight:600; color:#333; }
+  .ep-desc { font-size:.85rem; color:#666; margin-bottom:14px; }
+  pre {
+    background:#1e1e1e; color:#d4d4d4; padding:16px; border-radius:8px;
+    font-size:.8rem; overflow-x:auto; line-height:1.6;
+  }
+  .key   { color:#9cdcfe; }
+  .str   { color:#ce9178; }
+  .num   { color:#b5cea8; }
+  .bool  { color:#569cd6; }
+  .label { font-size:.75rem; color:#999; font-weight:600;
+           text-transform:uppercase; letter-spacing:.05em; margin-bottom:6px; }
+  .section-title {
+    font-size:1.1rem; font-weight:700; color:#1b5e20;
+    margin:28px 0 14px; padding-bottom:8px;
+    border-bottom:2px solid #e8f5e9;
+  }
+  .auth-note {
+    background:#fff8e1; border-left:4px solid #f9a825;
+    padding:12px 16px; border-radius:6px; font-size:.85rem;
+    color:#555; margin-bottom:20px;
+  }
+</style>
+
+<div class="auth-note">
+  🔐 All endpoints except <code>/api/auth/register/</code> and
+  <code>/api/auth/login/</code> require a Bearer token in the
+  <code>Authorization</code> header:<br>
+  <code>Authorization: Bearer &lt;access_token&gt;</code>
+</div>
+
+<!-- ── AUTH ── -->
+<div class="section-title">🔑 Authentication</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method POST">POST</span>
+    <span class="ep-path">/api/auth/register/</span>
+  </div>
+  <div class="ep-desc">Register a new user and receive JWT tokens.</div>
+  <div class="label">Request Body</div>
+  <pre>{
+  <span class="key">"username"</span>:   <span class="str">"vishva"</span>,
+  <span class="key">"email"</span>:      <span class="str">"vishva@example.com"</span>,
+  <span class="key">"first_name"</span>: <span class="str">"Vishva"</span>,
+  <span class="key">"last_name"</span>:  <span class="str">"D"</span>,
+  <span class="key">"password"</span>:   <span class="str">"securepass123"</span>,
+  <span class="key">"password2"</span>:  <span class="str">"securepass123"</span>
+}</pre>
+  <div class="label" style="margin-top:12px;">Response 201</div>
+  <pre>{
+  <span class="key">"user"</span>: { <span class="key">"id"</span>: <span class="num">1</span>, <span class="key">"username"</span>: <span class="str">"vishva"</span>, <span class="key">"email"</span>: <span class="str">"..."</span> },
+  <span class="key">"access"</span>:  <span class="str">"eyJhbGci..."</span>,
+  <span class="key">"refresh"</span>: <span class="str">"eyJhbGci..."</span>
+}</pre>
+</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method POST">POST</span>
+    <span class="ep-path">/api/auth/login/</span>
+  </div>
+  <div class="ep-desc">Login and receive JWT access + refresh tokens.</div>
+  <div class="label">Request Body</div>
+  <pre>{ <span class="key">"username"</span>: <span class="str">"vishva"</span>, <span class="key">"password"</span>: <span class="str">"securepass123"</span> }</pre>
+</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method POST">POST</span>
+    <span class="ep-path">/api/auth/refresh/</span>
+  </div>
+  <div class="ep-desc">Get a new access token using the refresh token.</div>
+  <div class="label">Request Body</div>
+  <pre>{ <span class="key">"refresh"</span>: <span class="str">"eyJhbGci..."</span> }</pre>
+</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method GET">GET</span>
+    <span class="ep-path">/api/auth/me/</span>
+  </div>
+  <div class="ep-desc">Get the currently authenticated user's profile.</div>
+</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method POST">POST</span>
+    <span class="ep-path">/api/auth/logout/</span>
+  </div>
+  <div class="ep-desc">Blacklist the refresh token (logout).</div>
+  <div class="label">Request Body</div>
+  <pre>{ <span class="key">"refresh"</span>: <span class="str">"eyJhbGci..."</span> }</pre>
+</div>
+
+<!-- ── PREDICT ── -->
+<div class="section-title">🔮 Prediction</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method POST">POST</span>
+    <span class="ep-path">/api/predict/</span>
+  </div>
+  <div class="ep-desc">
+    Submit production parameters. LDA model predicts the optimal
+    waste management strategy and saves the record.
+  </div>
+  <div class="label">Request Body</div>
+  <pre>{
+  <span class="key">"raw_material"</span>:         <span class="str">"Iron Ore"</span>,       <span style="color:#6a9955;">// Iron Ore | Coal | Limestone | Steel Scrap | Coke</span>
+  <span class="key">"production_process"</span>:   <span class="str">"Melting"</span>,        <span style="color:#6a9955;">// Melting | Casting | Rolling | Heating | Cutting</span>
+  <span class="key">"material_quantity_kg"</span>: <span class="num">1500</span>,
+  <span class="key">"temperature_c"</span>:        <span class="num">1400</span>,
+  <span class="key">"production_time_hr"</span>:   <span class="num">5.0</span>,
+  <span class="key">"waste_type"</span>:           <span class="str">"Slag"</span>,           <span style="color:#6a9955;">// Slag | Dust | Scale | Metal Scrap | Ash</span>
+  <span class="key">"waste_quantity_kg"</span>:    <span class="num">200</span>,
+  <span class="key">"hazardous"</span>:            <span class="bool">false</span>,
+  <span class="key">"recyclable"</span>:           <span class="bool">true</span>
+}</pre>
+  <div class="label" style="margin-top:12px;">Response 201</div>
+  <pre>{
+  <span class="key">"prediction"</span>: {
+    <span class="key">"strategy"</span>:    <span class="str">"REDUCE"</span>,
+    <span class="key">"confidence"</span>:  <span class="num">99.2</span>,
+    <span class="key">"icon"</span>:        <span class="str">"📉"</span>,
+    <span class="key">"description"</span>: <span class="str">"Minimize waste generation at source."</span>,
+    <span class="key">"action"</span>:      <span class="str">"Optimize raw material usage..."</span>
+  },
+  <span class="key">"record"</span>: { <span class="key">"id"</span>: <span class="num">42</span>, <span class="key">"predicted_strategy"</span>: <span class="str">"REDUCE"</span>, ... }
+}</pre>
+</div>
+
+<!-- ── RECORDS ── -->
+<div class="section-title">📋 Records</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method GET">GET</span>
+    <span class="ep-path">/api/records/</span>
+  </div>
+  <div class="ep-desc">
+    List all predictions for the authenticated user (paginated, 20/page).<br>
+    Optional filter: <code>?strategy=RECYCLE</code>
+  </div>
+  <div class="label">Response 200</div>
+  <pre>{
+  <span class="key">"count"</span>: <span class="num">42</span>,
+  <span class="key">"next"</span>:  <span class="str">"http://localhost:8000/api/records/?page=2"</span>,
+  <span class="key">"results"</span>: [ { <span class="key">"id"</span>: <span class="num">1</span>, <span class="key">"predicted_strategy"</span>: <span class="str">"REUSE"</span>, ... } ]
+}</pre>
+</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method GET">GET</span>
+    <span class="ep-path">/api/records/&lt;id&gt;/</span>
+  </div>
+  <div class="ep-desc">Retrieve a single prediction record by ID.</div>
+</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method DELETE">DELETE</span>
+    <span class="ep-path">/api/records/&lt;id&gt;/</span>
+  </div>
+  <div class="ep-desc">Delete a prediction record. Returns 204 No Content.</div>
+</div>
+
+<!-- ── STATS ── -->
+<div class="section-title">📊 Statistics</div>
+
+<div class="endpoint">
+  <div class="ep-header">
+    <span class="method GET">GET</span>
+    <span class="ep-path">/api/stats/</span>
+  </div>
+  <div class="ep-desc">Get model accuracy and the user's prediction statistics.</div>
+  <div class="label">Response 200</div>
+  <pre>{
+  <span class="key">"model_accuracy"</span>:    <span class="num">90.0</span>,
+  <span class="key">"total_predictions"</span>: <span class="num">15</span>,
+  <span class="key">"avg_confidence"</span>:    <span class="num">87.3</span>,
+  <span class="key">"strategy_counts"</span>:   { <span class="str">"REUSE"</span>: <span class="num">7</span>, <span class="str">"RECYCLE"</span>: <span class="num">5</span>, <span class="str">"REDUCE"</span>: <span class="num">2</span>, <span class="str">"TREATMENT"</span>: <span class="num">1</span> },
+  <span class="key">"waste_type_counts"</span>: { <span class="str">"Slag"</span>: <span class="num">4</span>, <span class="str">"Dust"</span>: <span class="num">6</span>, ... }
+}</pre>
+</div>
+
+{% endblock %}

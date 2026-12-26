@@ -1,0 +1,1001 @@
+raw_material,production_process,material_quantity_kg,temperature_c,production_time_hr,waste_type,waste_quantity_kg,hazardous,recyclable,management_strategy
+Iron Ore,Melting,1718,1520,4.1,Slag,263.97,0,1,REDUCE
+Iron Ore,Melting,647,1509,6.8,Slag,88.07,0,1,REDUCE
+Coal,Melting,1754,1490,8.8,Dust,45.84,1,0,TREATMENT
+Coal,Casting,741,1222,9.2,Scale,54.84,0,1,REUSE
+Coal,Casting,593,1235,2.0,Slag,93.28,0,1,REDUCE
+Limestone,Rolling,533,689,5.2,Dust,30.14,1,0,TREATMENT
+Steel Scrap,Heating,977,976,11.9,Scale,33.14,0,1,REUSE
+Iron Ore,Rolling,1021,637,2.2,Dust,44.66,1,0,TREATMENT
+Coal,Cutting,705,569,9.3,Scale,46.3,0,1,REUSE
+Iron Ore,Melting,1963,1478,3.1,Slag,312.53,0,1,REDUCE
+Coke,Rolling,1333,940,11.4,Dust,48.0,1,0,TREATMENT
+Limestone,Cutting,1129,303,11.5,Dust,84.4,1,0,TREATMENT
+Coke,Casting,607,1278,5.4,Slag,81.3,0,1,REDUCE
+Iron Ore,Melting,943,1528,4.0,Slag,158.24,0,1,REDUCE
+Coke,Cutting,462,786,11.4,Metal Scrap,58.79,0,1,RECYCLE
+Steel Scrap,Rolling,1017,843,8.3,Metal Scrap,86.6,0,1,RECYCLE
+Coke,Cutting,1405,525,1.6,Dust,100.57,1,0,TREATMENT
+Limestone,Cutting,1304,435,9.1,Dust,57.93,1,0,TREATMENT
+Coal,Heating,1041,1178,10.6,Ash,62.3,0,0,REUSE
+Iron Ore,Cutting,592,494,7.1,Metal Scrap,40.17,0,1,RECYCLE
+Coke,Melting,303,1616,12.0,Slag,53.6,0,1,REDUCE
+Steel Scrap,Heating,320,868,5.5,Dust,14.52,0,0,REUSE
+Coke,Heating,517,894,4.6,Ash,64.52,0,0,REDUCE
+Coke,Casting,522,1229,11.6,Slag,86.2,0,1,REDUCE
+Coke,Cutting,1385,340,8.0,Scale,106.48,0,1,REUSE
+Coal,Cutting,743,705,2.9,Dust,18.09,0,0,REUSE
+Iron Ore,Melting,1301,1504,6.8,Slag,225.5,0,1,REDUCE
+Coke,Rolling,1452,913,8.4,Scale,132.81,0,1,REUSE
+Coal,Melting,419,1640,7.3,Dust,25.66,1,0,TREATMENT
+Coal,Melting,389,1612,5.9,Dust,30.65,1,0,TREATMENT
+Limestone,Casting,219,1257,2.3,Scale,8.84,0,1,REUSE
+Steel Scrap,Melting,831,1543,10.9,Slag,141.18,0,1,REDUCE
+Limestone,Casting,1734,1279,11.2,Slag,288.64,0,1,REDUCE
+Coal,Heating,1842,954,4.3,Scale,160.55,0,1,REUSE
+Limestone,Rolling,825,920,9.9,Scale,28.76,0,1,REUSE
+Coal,Rolling,1513,760,5.7,Dust,53.97,0,0,REUSE
+Iron Ore,Melting,1421,1561,5.1,Dust,105.11,1,0,TREATMENT
+Limestone,Melting,1264,1587,8.7,Metal Scrap,75.47,0,1,RECYCLE
+Coke,Rolling,1558,934,2.8,Metal Scrap,166.22,0,1,RECYCLE
+Steel Scrap,Heating,1561,1088,8.6,Ash,163.58,0,0,REUSE
+Limestone,Casting,1442,1535,4.9,Metal Scrap,88.5,0,1,RECYCLE
+Steel Scrap,Melting,781,1581,8.5,Metal Scrap,95.16,0,1,RECYCLE
+Steel Scrap,Cutting,250,347,4.1,Scale,17.57,0,1,REUSE
+Limestone,Heating,1018,949,3.0,Scale,60.84,0,1,REUSE
+Steel Scrap,Casting,1151,1225,7.4,Slag,144.62,0,1,REDUCE
+Limestone,Casting,1869,1458,6.0,Scale,154.42,0,1,REUSE
+Coal,Casting,1192,1520,4.0,Metal Scrap,81.74,0,1,RECYCLE
+Steel Scrap,Cutting,673,692,8.8,Dust,32.27,0,0,REUSE
+Limestone,Casting,1624,1210,10.5,Scale,145.74,0,1,REUSE
+Limestone,Casting,1730,1479,9.9,Slag,222.86,0,1,REDUCE
+Limestone,Cutting,1921,778,11.2,Dust,114.84,1,0,TREATMENT
+Limestone,Cutting,302,566,5.5,Metal Scrap,22.27,0,1,RECYCLE
+Limestone,Rolling,1909,541,6.4,Dust,112.65,1,0,TREATMENT
+Iron Ore,Cutting,608,320,8.0,Metal Scrap,65.02,0,1,RECYCLE
+Coal,Cutting,1440,417,9.7,Metal Scrap,73.17,0,1,RECYCLE
+Limestone,Heating,1664,903,2.3,Scale,129.62,0,1,REUSE
+Iron Ore,Casting,1802,1221,5.1,Metal Scrap,84.51,0,1,RECYCLE
+Limestone,Melting,1087,1542,8.2,Dust,84.71,0,0,REUSE
+Coke,Heating,1152,1146,10.2,Scale,105.65,0,1,REUSE
+Steel Scrap,Heating,1367,1088,5.0,Dust,92.78,0,0,REUSE
+Coal,Casting,220,1464,11.5,Slag,22.91,0,1,REUSE
+Limestone,Heating,1823,717,2.5,Ash,212.19,0,0,REUSE
+Coal,Heating,1727,1263,5.0,Scale,89.96,0,1,REUSE
+Coke,Cutting,592,521,9.3,Scale,21.93,0,1,REUSE
+Steel Scrap,Rolling,665,684,3.4,Scale,33.55,0,1,REUSE
+Steel Scrap,Heating,410,712,7.5,Dust,14.41,1,0,TREATMENT
+Iron Ore,Heating,1207,775,7.6,Scale,120.19,0,1,REUSE
+Iron Ore,Casting,1765,1413,7.9,Scale,159.22,0,1,REUSE
+Limestone,Rolling,1364,817,2.1,Dust,48.94,1,0,TREATMENT
+Coke,Melting,520,1450,5.8,Metal Scrap,35.95,0,1,RECYCLE
+Limestone,Melting,1607,1509,11.2,Metal Scrap,193.47,0,1,RECYCLE
+Steel Scrap,Rolling,1892,572,2.2,Scale,114.92,0,1,REUSE
+Limestone,Rolling,1633,706,11.4,Dust,119.81,1,0,TREATMENT
+Iron Ore,Melting,668,1622,10.3,Metal Scrap,28.11,0,1,RECYCLE
+Steel Scrap,Heating,1262,1152,11.1,Ash,165.86,0,0,REDUCE
+Limestone,Rolling,857,843,2.6,Scale,74.52,0,1,REUSE
+Coke,Melting,1131,1472,4.8,Dust,78.6,0,0,REUSE
+Limestone,Heating,311,892,6.9,Scale,21.29,0,1,REUSE
+Coal,Heating,1630,1196,2.8,Scale,111.91,0,1,REUSE
+Iron Ore,Cutting,1923,416,6.3,Metal Scrap,106.53,0,1,RECYCLE
+Limestone,Heating,1167,949,6.3,Ash,117.66,0,0,REUSE
+Coal,Heating,896,1219,4.3,Ash,97.39,0,0,REUSE
+Steel Scrap,Heating,1303,1195,5.1,Scale,128.55,0,1,REUSE
+Steel Scrap,Casting,984,1319,10.5,Metal Scrap,112.64,0,1,RECYCLE
+Steel Scrap,Heating,275,829,6.8,Scale,25.78,0,1,REUSE
+Iron Ore,Cutting,1039,458,2.3,Scale,93.16,0,1,REUSE
+Coke,Heating,848,1199,10.7,Ash,100.44,0,0,REUSE
+Iron Ore,Heating,401,802,6.2,Scale,22.09,0,1,REUSE
+Limestone,Cutting,700,843,5.8,Dust,50.58,1,0,TREATMENT
+Coke,Cutting,675,772,8.2,Scale,52.27,0,1,REUSE
+Steel Scrap,Melting,1104,1538,11.9,Dust,78.07,1,0,TREATMENT
+Limestone,Melting,685,1547,7.5,Metal Scrap,75.3,0,1,RECYCLE
+Iron Ore,Casting,1971,1225,11.1,Scale,142.89,0,1,REUSE
+Coal,Cutting,1503,494,8.0,Dust,42.39,1,0,TREATMENT
+Iron Ore,Rolling,1815,725,1.9,Metal Scrap,88.96,0,1,RECYCLE
+Steel Scrap,Casting,1994,1387,7.1,Metal Scrap,131.0,0,1,RECYCLE
+Coal,Melting,1159,1469,3.0,Slag,192.41,0,1,REDUCE
+Coal,Melting,1819,1551,1.6,Metal Scrap,139.81,0,1,RECYCLE
+Coal,Melting,1582,1509,6.5,Metal Scrap,152.09,0,1,RECYCLE
+Limestone,Rolling,1529,709,2.7,Scale,140.83,0,1,REUSE
+Steel Scrap,Heating,1129,1079,8.5,Scale,103.84,0,1,REUSE
+Iron Ore,Heating,1460,1117,11.4,Dust,112.47,1,0,TREATMENT
+Coal,Casting,1520,1383,2.1,Metal Scrap,79.37,0,1,RECYCLE
+Coke,Melting,303,1535,4.1,Slag,48.09,0,1,REDUCE
+Steel Scrap,Rolling,1785,575,9.8,Dust,49.62,1,0,TREATMENT
+Iron Ore,Cutting,230,666,9.8,Metal Scrap,9.56,0,1,RECYCLE
+Iron Ore,Melting,1175,1564,9.7,Metal Scrap,100.11,0,1,RECYCLE
+Coke,Rolling,1138,829,11.6,Scale,90.89,0,1,REUSE
+Limestone,Melting,365,1532,7.9,Slag,33.81,0,1,REUSE
+Coke,Casting,803,1432,6.8,Metal Scrap,88.47,0,1,RECYCLE
+Steel Scrap,Heating,1124,933,5.8,Dust,43.56,0,0,REUSE
+Limestone,Melting,386,1471,2.5,Slag,59.62,0,1,REDUCE
+Coke,Rolling,1572,562,5.8,Dust,36.29,1,0,TREATMENT
+Iron Ore,Casting,1239,1308,3.1,Metal Scrap,62.97,0,1,RECYCLE
+Coke,Cutting,1853,739,10.4,Dust,140.36,1,0,TREATMENT
+Steel Scrap,Rolling,1639,890,4.7,Metal Scrap,95.29,0,1,RECYCLE
+Iron Ore,Melting,1728,1585,3.8,Dust,68.19,1,0,TREATMENT
+Iron Ore,Cutting,522,350,8.6,Scale,23.54,0,1,REUSE
+Coke,Melting,906,1560,2.7,Metal Scrap,80.33,0,1,RECYCLE
+Coke,Melting,215,1502,4.7,Slag,33.7,0,1,REDUCE
+Limestone,Cutting,464,689,7.1,Metal Scrap,57.23,0,1,RECYCLE
+Iron Ore,Heating,238,1170,11.2,Dust,10.72,1,0,TREATMENT
+Coal,Cutting,1841,771,10.2,Scale,122.75,0,1,REUSE
+Limestone,Rolling,1727,673,3.8,Scale,145.65,0,1,REUSE
+Coal,Cutting,683,405,3.0,Metal Scrap,37.76,0,1,RECYCLE
+Limestone,Heating,1745,1277,9.5,Dust,138.19,0,0,REUSE
+Coal,Cutting,1100,369,6.4,Dust,55.48,1,0,TREATMENT
+Iron Ore,Rolling,1903,646,2.3,Scale,162.57,0,1,REUSE
+Iron Ore,Heating,1858,1285,8.3,Dust,87.38,0,0,REUSE
+Iron Ore,Casting,1523,1288,1.9,Scale,85.44,0,1,REUSE
+Coal,Heating,1037,1046,8.6,Ash,58.69,0,0,REUSE
+Coal,Rolling,1682,936,8.4,Dust,47.91,0,0,REUSE
+Limestone,Cutting,1418,386,4.8,Scale,136.55,0,1,REUSE
+Coke,Melting,1523,1621,5.9,Dust,61.69,1,0,TREATMENT
+Steel Scrap,Cutting,358,602,10.4,Metal Scrap,33.64,0,1,RECYCLE
+Coke,Cutting,1423,685,3.1,Metal Scrap,166.65,0,1,RECYCLE
+Limestone,Rolling,1585,868,4.0,Metal Scrap,182.65,0,1,RECYCLE
+Limestone,Cutting,953,751,6.3,Scale,41.91,0,1,REUSE
+Coke,Cutting,1987,556,2.0,Scale,178.0,0,1,REUSE
+Coal,Melting,1762,1491,4.4,Metal Scrap,147.56,0,1,RECYCLE
+Coal,Melting,1049,1463,5.7,Dust,22.75,0,0,REUSE
+Coal,Cutting,481,339,4.5,Scale,14.61,0,1,REUSE
+Iron Ore,Melting,724,1505,10.3,Metal Scrap,73.04,0,1,RECYCLE
+Iron Ore,Melting,688,1557,8.2,Metal Scrap,35.15,0,1,RECYCLE
+Coke,Casting,695,1273,4.6,Slag,98.33,0,1,REDUCE
+Coal,Melting,1277,1589,6.8,Metal Scrap,100.94,0,1,RECYCLE
+Coal,Melting,931,1467,5.1,Metal Scrap,46.89,0,1,RECYCLE
+Coal,Casting,893,1529,3.3,Scale,30.73,0,1,REUSE
+Limestone,Melting,800,1501,2.0,Slag,134.86,0,1,REDUCE
+Limestone,Rolling,274,885,8.3,Metal Scrap,32.36,0,1,RECYCLE
+Coal,Heating,1019,1150,10.9,Dust,42.84,1,0,TREATMENT
+Iron Ore,Heating,361,1140,7.8,Ash,20.94,0,0,REUSE
+Coke,Heating,541,1154,5.2,Ash,60.31,0,0,REUSE
+Iron Ore,Melting,1574,1613,5.8,Metal Scrap,169.9,0,1,RECYCLE
+Limestone,Melting,458,1467,4.0,Metal Scrap,35.85,0,1,RECYCLE
+Coal,Rolling,1109,890,2.3,Scale,42.08,0,1,REUSE
+Steel Scrap,Heating,1260,1096,11.1,Ash,119.23,0,0,REUSE
+Limestone,Cutting,451,438,10.5,Scale,44.08,0,1,REUSE
+Coal,Rolling,1653,533,7.3,Metal Scrap,206.85,0,1,RECYCLE
+Coal,Casting,659,1262,11.8,Slag,68.32,0,1,REUSE
+Coke,Cutting,1453,388,2.2,Scale,127.33,0,1,REUSE
+Iron Ore,Cutting,849,375,6.2,Dust,45.06,0,0,REUSE
+Steel Scrap,Heating,1229,756,10.2,Scale,66.64,0,1,REUSE
+Coke,Rolling,1932,540,4.1,Dust,109.86,1,0,TREATMENT
+Coke,Casting,515,1287,8.4,Scale,46.59,0,1,REUSE
+Iron Ore,Melting,1513,1647,7.6,Metal Scrap,147.08,0,1,RECYCLE
+Coke,Rolling,1514,989,4.7,Scale,51.77,0,1,REUSE
+Limestone,Heating,1191,1175,3.6,Scale,64.52,0,1,REUSE
+Limestone,Cutting,1757,679,6.9,Metal Scrap,152.24,0,1,RECYCLE
+Coal,Heating,1969,1128,4.1,Ash,240.44,0,0,REDUCE
+Coke,Heating,1221,1015,6.7,Ash,179.08,0,0,REDUCE
+Iron Ore,Rolling,1213,805,10.8,Dust,32.08,1,0,TREATMENT
+Coal,Heating,949,746,5.7,Scale,58.39,0,1,REUSE
+Coke,Rolling,1890,819,8.6,Scale,130.5,0,1,REUSE
+Coal,Cutting,607,821,5.7,Metal Scrap,32.6,0,1,RECYCLE
+Coke,Casting,486,1367,11.3,Metal Scrap,67.58,0,1,RECYCLE
+Coke,Casting,1203,1488,4.6,Slag,140.55,0,1,REUSE
+Iron Ore,Casting,1171,1335,11.7,Scale,86.69,0,1,REUSE
+Coke,Heating,502,948,1.8,Scale,39.32,0,1,REUSE
+Limestone,Casting,1787,1513,11.2,Scale,178.47,0,1,REUSE
+Limestone,Casting,971,1360,11.5,Metal Scrap,72.08,0,1,RECYCLE
+Coal,Casting,1191,1298,11.6,Metal Scrap,74.42,0,1,RECYCLE
+Steel Scrap,Heating,849,1191,5.2,Scale,83.72,0,1,REUSE
+Coal,Cutting,794,343,4.5,Dust,51.48,0,0,REUSE
+Coal,Casting,1625,1339,2.9,Scale,74.42,0,1,REUSE
+Steel Scrap,Melting,405,1555,5.0,Dust,21.47,1,0,TREATMENT
+Limestone,Heating,1532,904,9.4,Dust,38.86,1,0,TREATMENT
+Iron Ore,Cutting,1055,480,11.3,Metal Scrap,84.08,0,1,RECYCLE
+Coal,Melting,218,1526,7.5,Slag,37.68,0,1,REDUCE
+Steel Scrap,Casting,1158,1339,3.5,Slag,130.93,0,1,REUSE
+Coal,Rolling,1362,845,9.5,Scale,72.12,0,1,REUSE
+Limestone,Melting,578,1485,6.5,Slag,46.63,0,1,REUSE
+Coke,Casting,223,1333,8.4,Scale,17.4,0,1,REUSE
+Coal,Melting,1508,1525,5.4,Slag,153.68,0,1,REUSE
+Limestone,Casting,1164,1475,9.9,Slag,181.8,0,1,REDUCE
+Coke,Rolling,359,969,7.4,Scale,14.9,0,1,REUSE
+Coke,Heating,438,910,9.0,Dust,20.68,1,0,TREATMENT
+Iron Ore,Casting,1146,1544,10.0,Scale,40.24,0,1,REUSE
+Limestone,Rolling,1634,532,7.2,Scale,95.79,0,1,REUSE
+Steel Scrap,Heating,966,1091,6.2,Dust,50.58,1,0,TREATMENT
+Steel Scrap,Casting,1004,1470,2.8,Slag,164.14,0,1,REDUCE
+Limestone,Casting,976,1317,4.1,Metal Scrap,57.44,0,1,RECYCLE
+Limestone,Casting,1768,1208,4.0,Slag,159.28,0,1,REUSE
+Iron Ore,Heating,1098,939,7.2,Ash,80.61,0,0,REUSE
+Coke,Casting,1782,1544,10.1,Slag,196.33,0,1,REUSE
+Iron Ore,Casting,1411,1289,8.1,Metal Scrap,63.06,0,1,RECYCLE
+Coke,Rolling,1626,713,5.8,Metal Scrap,187.71,0,1,RECYCLE
+Steel Scrap,Heating,318,1275,5.8,Dust,10.24,0,0,REUSE
+Coal,Melting,1296,1635,10.2,Slag,138.47,0,1,REUSE
+Coke,Casting,644,1445,3.7,Metal Scrap,84.3,0,1,RECYCLE
+Limestone,Cutting,1624,509,5.7,Metal Scrap,190.9,0,1,RECYCLE
+Coal,Rolling,1250,951,6.7,Scale,55.27,0,1,REUSE
+Coal,Heating,293,1276,10.6,Scale,17.35,0,1,REUSE
+Steel Scrap,Cutting,875,535,5.5,Metal Scrap,92.28,0,1,RECYCLE
+Limestone,Heating,544,1060,3.3,Scale,52.77,0,1,REUSE
+Coke,Melting,1918,1469,11.4,Metal Scrap,77.94,0,1,RECYCLE
+Steel Scrap,Melting,647,1579,6.3,Slag,91.73,0,1,REDUCE
+Iron Ore,Casting,1329,1410,1.6,Scale,104.79,0,1,REUSE
+Limestone,Cutting,419,398,7.0,Metal Scrap,38.82,0,1,RECYCLE
+Coal,Heating,1140,1278,4.1,Scale,102.69,0,1,REUSE
+Iron Ore,Melting,1030,1547,5.5,Dust,51.49,0,0,REUSE
+Coke,Melting,1281,1460,3.9,Metal Scrap,112.15,0,1,RECYCLE
+Coke,Casting,1547,1216,3.4,Metal Scrap,93.93,0,1,RECYCLE
+Iron Ore,Rolling,532,788,4.0,Metal Scrap,50.04,0,1,RECYCLE
+Iron Ore,Casting,1726,1377,2.1,Metal Scrap,82.16,0,1,RECYCLE
+Coal,Melting,1498,1519,9.7,Dust,68.77,1,0,TREATMENT
+Iron Ore,Casting,804,1326,9.0,Slag,85.86,0,1,REUSE
+Coal,Melting,387,1451,11.4,Dust,12.09,1,0,TREATMENT
+Limestone,Melting,253,1472,5.2,Slag,35.34,0,1,REDUCE
+Iron Ore,Casting,697,1492,7.0,Scale,24.0,0,1,REUSE
+Limestone,Rolling,1062,653,6.6,Scale,77.7,0,1,REUSE
+Limestone,Melting,477,1527,1.6,Dust,18.97,0,0,REUSE
+Coke,Cutting,815,628,7.8,Dust,63.67,1,0,TREATMENT
+Limestone,Casting,1801,1324,4.9,Metal Scrap,142.81,0,1,RECYCLE
+Coke,Cutting,1596,327,11.5,Scale,55.61,0,1,REUSE
+Limestone,Heating,485,1010,4.0,Scale,34.85,0,1,REUSE
+Coke,Heating,1294,1218,11.2,Scale,112.4,0,1,REUSE
+Coke,Melting,423,1646,4.1,Metal Scrap,44.29,0,1,RECYCLE
+Limestone,Rolling,1830,720,2.6,Scale,128.59,0,1,REUSE
+Limestone,Rolling,1001,737,9.6,Dust,49.02,0,0,REUSE
+Iron Ore,Melting,1902,1636,3.0,Dust,77.79,1,0,TREATMENT
+Limestone,Rolling,337,653,2.0,Dust,20.43,0,0,REUSE
+Steel Scrap,Casting,557,1482,3.2,Scale,23.98,0,1,REUSE
+Limestone,Heating,259,902,6.2,Dust,16.87,1,0,TREATMENT
+Iron Ore,Casting,582,1387,4.9,Metal Scrap,62.31,0,1,RECYCLE
+Limestone,Casting,1003,1500,2.7,Metal Scrap,102.04,0,1,RECYCLE
+Coke,Casting,373,1544,2.9,Slag,38.74,0,1,REUSE
+Coke,Cutting,1377,692,5.9,Scale,94.8,0,1,REUSE
+Limestone,Rolling,487,595,4.8,Metal Scrap,61.63,0,1,RECYCLE
+Limestone,Casting,1235,1534,6.7,Scale,85.93,0,1,REUSE
+Steel Scrap,Rolling,266,640,3.9,Metal Scrap,22.8,0,1,RECYCLE
+Iron Ore,Casting,433,1337,9.6,Metal Scrap,50.09,0,1,RECYCLE
+Limestone,Melting,1707,1617,9.4,Dust,122.45,0,0,REUSE
+Iron Ore,Cutting,629,659,10.5,Dust,20.38,1,0,TREATMENT
+Coal,Casting,775,1505,7.2,Metal Scrap,53.68,0,1,RECYCLE
+Iron Ore,Cutting,1736,721,11.1,Scale,138.53,0,1,REUSE
+Steel Scrap,Heating,1202,845,7.6,Dust,81.35,1,0,TREATMENT
+Coal,Rolling,1131,986,6.6,Dust,72.22,1,0,TREATMENT
+Coal,Melting,1829,1586,5.7,Dust,67.7,1,0,TREATMENT
+Limestone,Rolling,1597,890,2.0,Scale,65.57,0,1,REUSE
+Limestone,Melting,1076,1501,12.0,Slag,181.0,0,1,REDUCE
+Coal,Rolling,368,690,8.5,Dust,22.8,1,0,TREATMENT
+Iron Ore,Melting,637,1572,2.3,Metal Scrap,68.79,0,1,RECYCLE
+Limestone,Cutting,1178,372,3.9,Metal Scrap,59.19,0,1,RECYCLE
+Steel Scrap,Cutting,340,843,7.4,Dust,19.61,1,0,TREATMENT
+Limestone,Cutting,377,402,3.0,Metal Scrap,29.56,0,1,RECYCLE
+Coal,Melting,708,1591,7.8,Metal Scrap,83.47,0,1,RECYCLE
+Coal,Cutting,1260,821,3.5,Scale,81.45,0,1,REUSE
+Iron Ore,Cutting,1223,372,7.0,Metal Scrap,163.14,0,1,RECYCLE
+Coal,Casting,1598,1288,9.5,Slag,130.51,0,1,REUSE
+Limestone,Casting,786,1521,9.0,Metal Scrap,63.06,0,1,RECYCLE
+Iron Ore,Rolling,361,761,11.2,Scale,28.04,0,1,REUSE
+Iron Ore,Rolling,1630,723,9.2,Scale,118.37,0,1,REUSE
+Coal,Cutting,444,312,8.9,Dust,22.66,1,0,TREATMENT
+Coal,Cutting,1735,575,9.2,Metal Scrap,74.49,0,1,RECYCLE
+Coke,Melting,1216,1566,6.9,Slag,158.03,0,1,REDUCE
+Coke,Melting,667,1639,6.8,Slag,110.63,0,1,REDUCE
+Steel Scrap,Melting,1332,1632,9.3,Dust,52.21,1,0,TREATMENT
+Iron Ore,Casting,1578,1226,3.4,Scale,78.52,0,1,REUSE
+Coal,Rolling,376,783,6.3,Metal Scrap,36.24,0,1,RECYCLE
+Coke,Heating,1782,900,9.2,Scale,82.52,0,1,REUSE
+Coal,Melting,886,1450,9.5,Dust,45.88,1,0,TREATMENT
+Iron Ore,Cutting,1657,586,2.5,Metal Scrap,152.4,0,1,RECYCLE
+Iron Ore,Casting,395,1458,2.9,Metal Scrap,38.23,0,1,RECYCLE
+Coal,Rolling,1840,701,8.9,Dust,140.97,0,0,REUSE
+Iron Ore,Cutting,416,468,6.2,Scale,21.46,0,1,REUSE
+Coal,Melting,385,1490,10.0,Dust,27.01,1,0,TREATMENT
+Steel Scrap,Rolling,1011,762,2.0,Metal Scrap,140.6,0,1,RECYCLE
+Coke,Cutting,393,773,2.6,Metal Scrap,18.14,0,1,RECYCLE
+Limestone,Rolling,1605,822,11.3,Scale,55.39,0,1,REUSE
+Limestone,Cutting,388,639,2.8,Scale,25.11,0,1,REUSE
+Limestone,Heating,553,1062,3.8,Ash,35.87,0,0,REUSE
+Coal,Heating,1043,1263,6.5,Ash,72.95,0,0,REUSE
+Coke,Melting,983,1650,9.0,Dust,49.29,1,0,TREATMENT
+Coal,Casting,648,1215,10.9,Metal Scrap,90.17,0,1,RECYCLE
+Steel Scrap,Melting,707,1618,4.0,Metal Scrap,93.13,0,1,RECYCLE
+Limestone,Rolling,1918,932,3.3,Scale,61.33,0,1,REUSE
+Coal,Casting,1354,1272,7.4,Slag,221.61,0,1,REDUCE
+Iron Ore,Melting,315,1509,7.8,Slag,41.78,0,1,REDUCE
+Steel Scrap,Rolling,321,511,3.1,Dust,23.0,1,0,TREATMENT
+Limestone,Casting,406,1372,4.7,Slag,72.1,0,1,REDUCE
+Coal,Cutting,1648,665,3.8,Dust,62.08,1,0,TREATMENT
+Coke,Heating,1942,1281,1.8,Scale,72.41,0,1,REUSE
+Limestone,Cutting,878,379,4.0,Scale,65.62,0,1,REUSE
+Coal,Heating,223,971,3.7,Scale,12.71,0,1,REUSE
+Limestone,Cutting,1047,804,10.8,Scale,79.12,0,1,REUSE
+Steel Scrap,Cutting,1124,375,9.9,Metal Scrap,80.78,0,1,RECYCLE
+Limestone,Cutting,1699,376,7.2,Metal Scrap,235.36,0,1,RECYCLE
+Steel Scrap,Casting,1089,1280,2.1,Metal Scrap,64.25,0,1,RECYCLE
+Coal,Rolling,809,621,2.5,Metal Scrap,100.3,0,1,RECYCLE
+Coal,Casting,1183,1302,2.5,Slag,114.85,0,1,REUSE
+Limestone,Heating,1201,971,2.5,Scale,39.78,0,1,REUSE
+Limestone,Heating,739,931,10.3,Scale,39.95,0,1,REUSE
+Coke,Heating,1749,932,7.3,Dust,125.95,0,0,REUSE
+Limestone,Rolling,361,702,11.0,Dust,19.6,1,0,TREATMENT
+Limestone,Cutting,542,516,10.0,Metal Scrap,25.93,0,1,RECYCLE
+Steel Scrap,Casting,728,1363,11.1,Slag,64.58,0,1,REUSE
+Iron Ore,Casting,1403,1467,9.7,Slag,170.39,0,1,REDUCE
+Iron Ore,Casting,1796,1251,9.8,Scale,125.79,0,1,REUSE
+Limestone,Melting,552,1520,5.7,Metal Scrap,60.37,0,1,RECYCLE
+Steel Scrap,Melting,1727,1571,11.2,Dust,63.59,1,0,TREATMENT
+Iron Ore,Cutting,475,607,11.7,Scale,17.22,0,1,REUSE
+Limestone,Cutting,1887,716,9.3,Dust,55.74,1,0,TREATMENT
+Steel Scrap,Casting,2000,1491,1.8,Slag,335.04,0,1,REDUCE
+Coal,Cutting,761,677,10.1,Dust,26.27,1,0,TREATMENT
+Limestone,Casting,1329,1379,5.1,Metal Scrap,144.71,0,1,RECYCLE
+Coke,Cutting,1955,526,8.3,Dust,140.52,1,0,TREATMENT
+Limestone,Cutting,1525,477,7.8,Metal Scrap,153.77,0,1,RECYCLE
+Coal,Heating,971,1057,6.3,Ash,128.59,0,0,REDUCE
+Coke,Rolling,1349,831,7.7,Metal Scrap,68.54,0,1,RECYCLE
+Coal,Rolling,1543,864,11.5,Dust,114.15,0,0,REUSE
+Coke,Heating,1552,1027,8.6,Scale,90.52,0,1,REUSE
+Iron Ore,Casting,1650,1492,10.1,Metal Scrap,102.69,0,1,RECYCLE
+Coal,Casting,814,1287,10.3,Scale,70.48,0,1,REUSE
+Steel Scrap,Rolling,1540,545,3.8,Scale,74.29,0,1,REUSE
+Coal,Heating,1943,820,6.4,Scale,126.36,0,1,REUSE
+Limestone,Casting,811,1411,2.1,Slag,76.02,0,1,REUSE
+Limestone,Cutting,847,484,9.7,Scale,52.21,0,1,REUSE
+Steel Scrap,Cutting,1380,462,6.6,Metal Scrap,115.05,0,1,RECYCLE
+Iron Ore,Melting,1293,1501,9.2,Slag,218.78,0,1,REDUCE
+Steel Scrap,Cutting,1620,652,4.8,Metal Scrap,160.16,0,1,RECYCLE
+Coal,Heating,1690,1232,7.8,Dust,134.81,0,0,REUSE
+Steel Scrap,Heating,239,933,3.9,Ash,24.01,0,0,REUSE
+Iron Ore,Heating,1995,961,9.6,Scale,62.61,0,1,REUSE
+Iron Ore,Heating,1109,1089,2.8,Dust,64.12,1,0,TREATMENT
+Coke,Rolling,1475,810,8.9,Metal Scrap,74.47,0,1,RECYCLE
+Iron Ore,Heating,606,904,9.7,Scale,41.43,0,1,REUSE
+Steel Scrap,Heating,877,940,1.5,Scale,84.6,0,1,REUSE
+Coke,Melting,1681,1635,2.6,Dust,60.26,0,0,REUSE
+Iron Ore,Rolling,937,910,8.6,Metal Scrap,46.38,0,1,RECYCLE
+Steel Scrap,Rolling,932,957,6.1,Dust,37.81,1,0,TREATMENT
+Limestone,Rolling,1911,697,8.7,Metal Scrap,200.43,0,1,RECYCLE
+Iron Ore,Cutting,412,726,11.1,Scale,22.7,0,1,REUSE
+Iron Ore,Cutting,1189,799,2.7,Scale,107.94,0,1,REUSE
+Coke,Casting,1682,1489,3.9,Scale,101.42,0,1,REUSE
+Steel Scrap,Heating,908,1094,3.1,Scale,59.37,0,1,REUSE
+Limestone,Heating,1980,869,2.3,Dust,99.82,1,0,TREATMENT
+Steel Scrap,Melting,1140,1563,9.9,Dust,89.88,1,0,TREATMENT
+Limestone,Heating,273,1270,7.3,Ash,31.05,0,0,REUSE
+Limestone,Rolling,944,922,2.1,Scale,75.68,0,1,REUSE
+Coal,Heating,433,799,9.5,Ash,49.09,0,0,REUSE
+Coal,Melting,293,1492,6.7,Metal Scrap,23.71,0,1,RECYCLE
+Limestone,Cutting,1136,495,9.0,Metal Scrap,50.72,0,1,RECYCLE
+Limestone,Heating,1548,1216,2.9,Dust,71.16,0,0,REUSE
+Steel Scrap,Casting,555,1265,2.6,Scale,54.7,0,1,REUSE
+Steel Scrap,Rolling,1014,993,5.1,Metal Scrap,54.08,0,1,RECYCLE
+Coal,Casting,1962,1360,9.0,Scale,106.28,0,1,REUSE
+Steel Scrap,Cutting,1231,630,9.0,Scale,95.03,0,1,REUSE
+Coke,Rolling,1997,933,5.9,Scale,87.85,0,1,REUSE
+Steel Scrap,Rolling,1599,628,3.0,Scale,139.08,0,1,REUSE
+Iron Ore,Casting,1977,1545,9.3,Slag,304.93,0,1,REDUCE
+Coal,Melting,981,1549,5.9,Metal Scrap,93.4,0,1,RECYCLE
+Limestone,Cutting,1497,676,9.4,Dust,47.32,0,0,REUSE
+Iron Ore,Cutting,555,826,2.8,Metal Scrap,53.09,0,1,RECYCLE
+Coal,Heating,1653,858,1.9,Dust,116.68,0,0,REUSE
+Coke,Rolling,349,901,8.9,Dust,17.56,1,0,TREATMENT
+Iron Ore,Rolling,653,952,3.7,Metal Scrap,45.29,0,1,RECYCLE
+Coke,Melting,434,1621,5.1,Slag,73.98,0,1,REDUCE
+Coal,Heating,1830,816,5.6,Scale,120.78,0,1,REUSE
+Coke,Heating,1196,744,4.6,Scale,115.94,0,1,REUSE
+Coke,Casting,215,1520,2.2,Scale,9.54,0,1,REUSE
+Limestone,Melting,1729,1625,3.1,Dust,53.04,1,0,TREATMENT
+Steel Scrap,Rolling,1034,698,6.2,Metal Scrap,43.11,0,1,RECYCLE
+Coke,Melting,1748,1640,7.6,Metal Scrap,132.45,0,1,RECYCLE
+Coke,Melting,776,1645,11.2,Dust,40.36,1,0,TREATMENT
+Coke,Rolling,1498,573,4.6,Dust,108.58,1,0,TREATMENT
+Coke,Casting,1007,1475,7.2,Slag,111.24,0,1,REUSE
+Coke,Cutting,529,488,3.8,Scale,47.4,0,1,REUSE
+Coke,Heating,1520,1262,2.3,Scale,80.8,0,1,REUSE
+Steel Scrap,Cutting,404,591,8.0,Metal Scrap,34.37,0,1,RECYCLE
+Coke,Casting,946,1361,11.6,Slag,76.14,0,1,REUSE
+Coal,Cutting,1591,639,10.7,Scale,119.63,0,1,REUSE
+Iron Ore,Rolling,1958,923,3.0,Dust,124.62,0,0,REUSE
+Iron Ore,Casting,1385,1407,9.6,Slag,236.32,0,1,REDUCE
+Steel Scrap,Rolling,1003,614,10.9,Dust,50.78,1,0,TREATMENT
+Steel Scrap,Casting,1601,1284,9.5,Slag,199.52,0,1,REDUCE
+Limestone,Rolling,282,612,9.5,Scale,26.38,0,1,REUSE
+Coal,Heating,1161,1165,10.8,Ash,139.75,0,0,REDUCE
+Coal,Casting,1314,1491,3.3,Scale,62.56,0,1,REUSE
+Steel Scrap,Casting,1031,1380,10.1,Metal Scrap,90.95,0,1,RECYCLE
+Steel Scrap,Cutting,357,826,8.3,Metal Scrap,19.9,0,1,RECYCLE
+Limestone,Rolling,1675,558,6.6,Metal Scrap,165.96,0,1,RECYCLE
+Steel Scrap,Casting,1413,1282,2.9,Scale,60.2,0,1,REUSE
+Limestone,Casting,1354,1526,1.7,Scale,98.11,0,1,REUSE
+Limestone,Heating,549,924,10.2,Scale,36.1,0,1,REUSE
+Steel Scrap,Rolling,1128,805,7.7,Scale,105.64,0,1,REUSE
+Limestone,Cutting,1440,398,3.4,Dust,93.81,1,0,TREATMENT
+Coke,Casting,1894,1200,10.9,Scale,127.06,0,1,REUSE
+Steel Scrap,Heating,1817,1090,5.2,Scale,86.88,0,1,REUSE
+Steel Scrap,Melting,780,1603,10.7,Dust,15.93,1,0,TREATMENT
+Limestone,Cutting,1608,623,5.8,Metal Scrap,169.09,0,1,RECYCLE
+Coal,Casting,764,1548,5.7,Slag,92.69,0,1,REDUCE
+Coal,Rolling,1383,676,9.6,Metal Scrap,173.57,0,1,RECYCLE
+Steel Scrap,Melting,639,1580,5.7,Dust,14.78,1,0,TREATMENT
+Iron Ore,Cutting,1165,745,2.4,Scale,115.23,0,1,REUSE
+Coke,Casting,786,1505,2.1,Slag,113.21,0,1,REDUCE
+Coal,Cutting,268,822,6.9,Metal Scrap,28.78,0,1,RECYCLE
+Iron Ore,Rolling,1796,704,5.2,Metal Scrap,107.82,0,1,RECYCLE
+Coke,Rolling,1687,924,7.4,Dust,95.12,0,0,REUSE
+Coke,Melting,734,1494,5.8,Slag,99.72,0,1,REDUCE
+Coal,Casting,1865,1494,4.1,Metal Scrap,179.63,0,1,RECYCLE
+Limestone,Heating,1401,728,6.6,Dust,84.92,1,0,TREATMENT
+Coal,Casting,1297,1204,8.9,Metal Scrap,63.94,0,1,RECYCLE
+Steel Scrap,Heating,842,1062,3.8,Scale,54.67,0,1,REUSE
+Steel Scrap,Cutting,1706,547,10.7,Metal Scrap,210.68,0,1,RECYCLE
+Iron Ore,Melting,1584,1619,6.7,Slag,247.78,0,1,REDUCE
+Limestone,Casting,1979,1340,6.7,Scale,170.09,0,1,REUSE
+Limestone,Casting,266,1457,5.1,Scale,13.86,0,1,REUSE
+Iron Ore,Melting,1580,1503,5.5,Slag,177.82,0,1,REUSE
+Limestone,Casting,902,1387,3.4,Metal Scrap,99.28,0,1,RECYCLE
+Steel Scrap,Casting,468,1494,8.7,Slag,71.17,0,1,REDUCE
+Steel Scrap,Heating,1850,709,3.4,Dust,96.27,1,0,TREATMENT
+Coal,Casting,1958,1490,2.0,Slag,291.85,0,1,REDUCE
+Limestone,Rolling,732,684,5.3,Dust,19.96,0,0,REUSE
+Steel Scrap,Casting,1379,1532,8.3,Slag,245.38,0,1,REDUCE
+Limestone,Melting,980,1607,4.5,Metal Scrap,124.29,0,1,RECYCLE
+Coke,Casting,1028,1236,2.3,Metal Scrap,73.7,0,1,RECYCLE
+Coal,Heating,1799,1071,9.4,Scale,145.62,0,1,REUSE
+Coal,Melting,631,1492,5.7,Slag,54.51,0,1,REUSE
+Iron Ore,Melting,737,1608,3.1,Metal Scrap,58.21,0,1,RECYCLE
+Steel Scrap,Cutting,1278,474,1.8,Dust,61.38,0,0,REUSE
+Coke,Heating,476,1252,3.4,Scale,35.6,0,1,REUSE
+Coke,Rolling,911,746,7.2,Scale,27.34,0,1,REUSE
+Steel Scrap,Rolling,787,740,7.1,Dust,16.17,1,0,TREATMENT
+Steel Scrap,Melting,1322,1545,3.5,Metal Scrap,85.92,0,1,RECYCLE
+Steel Scrap,Rolling,362,716,8.1,Dust,22.11,1,0,TREATMENT
+Coal,Heating,585,770,3.4,Dust,36.29,1,0,TREATMENT
+Steel Scrap,Melting,1295,1455,3.5,Slag,140.13,0,1,REUSE
+Iron Ore,Heating,644,1050,5.9,Dust,25.64,0,0,REUSE
+Iron Ore,Rolling,1788,700,2.2,Metal Scrap,231.67,0,1,RECYCLE
+Steel Scrap,Heating,1779,1153,4.1,Ash,105.67,0,0,REUSE
+Limestone,Rolling,861,581,8.1,Scale,43.84,0,1,REUSE
+Coal,Melting,1968,1620,3.8,Slag,203.88,0,1,REUSE
+Limestone,Cutting,218,343,7.6,Dust,5.53,1,0,TREATMENT
+Coke,Rolling,1755,820,2.1,Metal Scrap,193.28,0,1,RECYCLE
+Coke,Rolling,1849,956,6.1,Scale,60.58,0,1,REUSE
+Limestone,Casting,803,1477,8.8,Slag,109.75,0,1,REDUCE
+Coke,Casting,528,1235,7.1,Metal Scrap,35.02,0,1,RECYCLE
+Limestone,Cutting,238,672,9.6,Metal Scrap,11.03,0,1,RECYCLE
+Limestone,Casting,515,1513,4.5,Metal Scrap,26.29,0,1,RECYCLE
+Steel Scrap,Cutting,1988,332,3.6,Scale,127.82,0,1,REUSE
+Coke,Casting,724,1225,5.3,Scale,68.77,0,1,REUSE
+Iron Ore,Heating,1840,762,5.3,Scale,161.29,0,1,REUSE
+Coal,Casting,283,1236,10.3,Slag,49.37,0,1,REDUCE
+Steel Scrap,Cutting,1277,554,7.5,Metal Scrap,122.35,0,1,RECYCLE
+Limestone,Heating,413,870,9.8,Scale,25.2,0,1,REUSE
+Coal,Rolling,1326,666,10.4,Metal Scrap,110.14,0,1,RECYCLE
+Steel Scrap,Heating,1768,1263,11.2,Dust,35.38,1,0,TREATMENT
+Iron Ore,Casting,476,1354,1.6,Slag,48.31,0,1,REUSE
+Coke,Casting,1339,1492,11.2,Slag,119.75,0,1,REUSE
+Steel Scrap,Cutting,724,607,2.5,Scale,46.17,0,1,REUSE
+Limestone,Casting,1878,1248,7.7,Metal Scrap,226.93,0,1,RECYCLE
+Coal,Rolling,1873,722,5.9,Scale,57.69,0,1,REUSE
+Limestone,Melting,824,1584,1.9,Metal Scrap,59.89,0,1,RECYCLE
+Limestone,Heating,1741,1289,6.8,Ash,112.82,0,0,REUSE
+Iron Ore,Casting,1017,1334,2.4,Scale,44.61,0,1,REUSE
+Limestone,Casting,601,1487,8.0,Scale,46.84,0,1,REUSE
+Coke,Melting,430,1621,5.8,Dust,9.22,0,0,REUSE
+Coke,Heating,1476,849,6.1,Ash,185.64,0,0,REDUCE
+Iron Ore,Cutting,1471,451,10.6,Scale,46.47,0,1,REUSE
+Steel Scrap,Casting,633,1304,7.2,Metal Scrap,64.76,0,1,RECYCLE
+Limestone,Casting,1558,1469,2.0,Slag,134.01,0,1,REUSE
+Iron Ore,Melting,995,1619,4.3,Metal Scrap,50.54,0,1,RECYCLE
+Limestone,Casting,1653,1250,11.0,Metal Scrap,153.99,0,1,RECYCLE
+Iron Ore,Melting,706,1585,4.7,Dust,29.03,1,0,TREATMENT
+Coke,Rolling,1862,531,8.1,Metal Scrap,226.21,0,1,RECYCLE
+Steel Scrap,Rolling,1004,836,2.9,Dust,57.76,1,0,TREATMENT
+Steel Scrap,Heating,839,1037,6.2,Ash,87.37,0,0,REUSE
+Coal,Casting,476,1420,12.0,Slag,69.32,0,1,REDUCE
+Iron Ore,Cutting,850,449,9.1,Scale,81.06,0,1,REUSE
+Coal,Cutting,1795,492,2.6,Metal Scrap,248.78,0,1,RECYCLE
+Coke,Cutting,672,326,5.3,Dust,32.34,1,0,TREATMENT
+Limestone,Heating,1170,840,3.2,Ash,60.26,0,0,REUSE
+Steel Scrap,Cutting,335,481,11.2,Scale,15.84,0,1,REUSE
+Limestone,Melting,1445,1638,10.2,Metal Scrap,146.16,0,1,RECYCLE
+Iron Ore,Casting,423,1431,6.3,Slag,70.97,0,1,REDUCE
+Limestone,Casting,1767,1522,11.6,Slag,192.81,0,1,REUSE
+Limestone,Rolling,1455,970,2.1,Dust,37.0,1,0,TREATMENT
+Coke,Casting,477,1401,5.8,Metal Scrap,40.72,0,1,RECYCLE
+Iron Ore,Rolling,863,854,8.3,Dust,23.17,1,0,TREATMENT
+Coke,Heating,1688,1223,7.9,Ash,214.08,0,0,REDUCE
+Steel Scrap,Cutting,1979,448,3.4,Dust,153.69,1,0,TREATMENT
+Steel Scrap,Cutting,207,559,1.6,Scale,9.66,0,1,REUSE
+Coke,Heating,1129,1119,6.1,Scale,77.93,0,1,REUSE
+Steel Scrap,Melting,578,1487,2.1,Dust,40.62,0,0,REUSE
+Iron Ore,Melting,1053,1495,3.2,Dust,70.8,1,0,TREATMENT
+Coke,Rolling,273,547,9.6,Metal Scrap,21.27,0,1,RECYCLE
+Coal,Heating,475,824,8.8,Dust,15.46,1,0,TREATMENT
+Coke,Melting,1190,1635,8.7,Metal Scrap,120.05,0,1,RECYCLE
+Coal,Cutting,1458,808,7.0,Dust,49.52,1,0,TREATMENT
+Iron Ore,Melting,1152,1610,9.9,Metal Scrap,138.19,0,1,RECYCLE
+Coke,Cutting,223,506,8.7,Scale,6.79,0,1,REUSE
+Coal,Rolling,1011,870,7.5,Scale,64.24,0,1,REUSE
+Limestone,Melting,1522,1484,6.6,Metal Scrap,192.57,0,1,RECYCLE
+Iron Ore,Casting,813,1489,9.1,Metal Scrap,34.04,0,1,RECYCLE
+Coal,Melting,505,1521,10.3,Dust,27.4,1,0,TREATMENT
+Coal,Rolling,1653,516,4.4,Scale,74.6,0,1,REUSE
+Coal,Cutting,429,683,9.7,Metal Scrap,36.2,0,1,RECYCLE
+Steel Scrap,Rolling,1190,875,10.7,Metal Scrap,64.65,0,1,RECYCLE
+Steel Scrap,Cutting,1683,337,6.3,Dust,38.11,0,0,REUSE
+Coal,Heating,294,805,7.0,Scale,13.14,0,1,REUSE
+Steel Scrap,Cutting,786,583,7.1,Scale,76.31,0,1,REUSE
+Coke,Casting,409,1305,7.2,Scale,19.28,0,1,REUSE
+Iron Ore,Rolling,1455,956,5.1,Metal Scrap,62.42,0,1,RECYCLE
+Iron Ore,Heating,1002,883,8.9,Scale,53.37,0,1,REUSE
+Steel Scrap,Casting,360,1438,7.5,Slag,58.06,0,1,REDUCE
+Limestone,Heating,674,929,3.0,Scale,35.8,0,1,REUSE
+Coal,Heating,1198,730,2.2,Ash,80.36,0,0,REUSE
+Steel Scrap,Casting,410,1407,10.1,Slag,46.16,0,1,REUSE
+Limestone,Cutting,1471,549,7.3,Scale,124.89,0,1,REUSE
+Limestone,Casting,1812,1375,7.2,Slag,176.32,0,1,REUSE
+Iron Ore,Casting,1420,1437,4.9,Slag,230.33,0,1,REDUCE
+Coke,Heating,870,1206,8.3,Ash,120.69,0,0,REDUCE
+Iron Ore,Cutting,1553,452,6.3,Scale,81.01,0,1,REUSE
+Coke,Rolling,1090,867,11.8,Metal Scrap,107.12,0,1,RECYCLE
+Coal,Melting,956,1590,11.7,Slag,143.72,0,1,REDUCE
+Steel Scrap,Heating,1638,1103,8.1,Scale,103.59,0,1,REUSE
+Steel Scrap,Casting,987,1384,10.3,Slag,107.43,0,1,REUSE
+Steel Scrap,Heating,1547,1147,11.7,Ash,141.68,0,0,REUSE
+Coke,Heating,1476,884,6.3,Dust,45.97,1,0,TREATMENT
+Steel Scrap,Casting,751,1410,11.2,Scale,28.48,0,1,REUSE
+Limestone,Melting,490,1636,9.2,Dust,12.4,1,0,TREATMENT
+Iron Ore,Casting,1834,1496,4.8,Slag,312.44,0,1,REDUCE
+Coke,Rolling,1062,680,11.6,Metal Scrap,46.23,0,1,RECYCLE
+Coke,Rolling,325,822,6.5,Scale,10.37,0,1,REUSE
+Limestone,Melting,459,1579,2.3,Dust,16.26,1,0,TREATMENT
+Coke,Cutting,1549,757,5.4,Metal Scrap,170.51,0,1,RECYCLE
+Coal,Melting,497,1602,11.3,Slag,81.39,0,1,REDUCE
+Steel Scrap,Cutting,1383,653,2.1,Scale,70.67,0,1,REUSE
+Coke,Cutting,977,699,6.5,Metal Scrap,81.55,0,1,RECYCLE
+Coal,Casting,1598,1221,2.5,Scale,143.96,0,1,REUSE
+Coal,Rolling,746,910,2.5,Dust,25.74,0,0,REUSE
+Coke,Rolling,1587,853,11.9,Metal Scrap,170.25,0,1,RECYCLE
+Iron Ore,Heating,919,924,9.1,Dust,70.13,0,0,REUSE
+Coke,Melting,1650,1480,2.4,Metal Scrap,174.31,0,1,RECYCLE
+Iron Ore,Cutting,718,601,6.4,Metal Scrap,94.97,0,1,RECYCLE
+Coal,Rolling,531,899,2.3,Scale,25.77,0,1,REUSE
+Limestone,Melting,1207,1501,7.9,Slag,174.47,0,1,REDUCE
+Iron Ore,Heating,1665,965,2.6,Ash,212.66,0,0,REDUCE
+Iron Ore,Melting,1561,1549,4.3,Metal Scrap,123.53,0,1,RECYCLE
+Limestone,Heating,1027,771,7.2,Ash,131.44,0,0,REDUCE
+Coal,Rolling,1596,655,5.7,Dust,113.64,0,0,REUSE
+Coal,Cutting,561,340,11.7,Dust,32.45,1,0,TREATMENT
+Limestone,Cutting,486,336,3.5,Dust,32.84,1,0,TREATMENT
+Limestone,Melting,275,1536,2.1,Metal Scrap,14.25,0,1,RECYCLE
+Coke,Cutting,1717,538,11.2,Metal Scrap,152.62,0,1,RECYCLE
+Steel Scrap,Cutting,229,476,8.1,Scale,7.9,0,1,REUSE
+Iron Ore,Melting,1218,1602,9.9,Slag,105.13,0,1,REUSE
+Limestone,Rolling,447,999,8.7,Dust,29.44,1,0,TREATMENT
+Iron Ore,Rolling,489,887,5.9,Dust,26.86,0,0,REUSE
+Coke,Heating,1792,861,1.7,Dust,111.83,1,0,TREATMENT
+Limestone,Cutting,622,446,8.2,Dust,38.25,1,0,TREATMENT
+Coke,Melting,1484,1650,4.7,Dust,76.89,1,0,TREATMENT
+Coke,Casting,649,1437,9.6,Scale,57.8,0,1,REUSE
+Limestone,Heating,561,863,8.5,Ash,39.81,0,0,REUSE
+Limestone,Melting,413,1639,2.1,Metal Scrap,48.96,0,1,RECYCLE
+Limestone,Casting,1387,1366,5.9,Scale,51.13,0,1,REUSE
+Limestone,Cutting,969,525,2.3,Dust,73.33,1,0,TREATMENT
+Steel Scrap,Heating,1674,898,8.1,Dust,39.47,0,0,REUSE
+Limestone,Heating,550,1051,3.8,Dust,31.18,0,0,REUSE
+Steel Scrap,Melting,1043,1583,6.6,Slag,145.14,0,1,REDUCE
+Steel Scrap,Cutting,870,744,7.6,Dust,39.21,0,0,REUSE
+Coke,Melting,1071,1585,5.6,Metal Scrap,91.3,0,1,RECYCLE
+Limestone,Cutting,471,667,4.6,Dust,13.99,1,0,TREATMENT
+Coke,Melting,1131,1568,9.6,Metal Scrap,134.57,0,1,RECYCLE
+Iron Ore,Heating,1614,1040,7.1,Dust,84.81,0,0,REUSE
+Iron Ore,Casting,887,1228,6.9,Scale,29.15,0,1,REUSE
+Coal,Cutting,1527,368,7.4,Metal Scrap,112.22,0,1,RECYCLE
+Coke,Cutting,1742,530,4.9,Scale,107.43,0,1,REUSE
+Coke,Casting,1898,1262,6.4,Scale,163.22,0,1,REUSE
+Iron Ore,Cutting,1137,389,2.3,Metal Scrap,154.25,0,1,RECYCLE
+Limestone,Cutting,1991,509,7.0,Dust,151.12,1,0,TREATMENT
+Iron Ore,Rolling,587,532,1.7,Scale,44.56,0,1,REUSE
+Coal,Heating,1415,1242,10.3,Dust,54.32,1,0,TREATMENT
+Coal,Rolling,1776,932,2.0,Metal Scrap,240.86,0,1,RECYCLE
+Steel Scrap,Cutting,1918,457,3.2,Metal Scrap,137.45,0,1,RECYCLE
+Coke,Melting,1563,1531,11.8,Slag,183.33,0,1,REUSE
+Limestone,Heating,1773,848,11.5,Dust,89.44,1,0,TREATMENT
+Coal,Casting,1565,1275,9.9,Scale,145.56,0,1,REUSE
+Steel Scrap,Casting,439,1357,1.8,Scale,32.88,0,1,REUSE
+Coke,Casting,654,1342,3.6,Slag,87.53,0,1,REDUCE
+Steel Scrap,Heating,850,1223,11.4,Scale,47.68,0,1,REUSE
+Coal,Rolling,919,657,11.8,Dust,73.11,1,0,TREATMENT
+Limestone,Heating,485,788,3.0,Dust,11.62,0,0,REUSE
+Iron Ore,Melting,1038,1613,11.1,Dust,77.74,0,0,REUSE
+Coal,Casting,1204,1221,10.1,Metal Scrap,84.75,0,1,RECYCLE
+Iron Ore,Cutting,737,607,11.5,Dust,33.19,1,0,TREATMENT
+Steel Scrap,Melting,444,1645,4.4,Slag,62.11,0,1,REDUCE
+Limestone,Melting,964,1581,9.2,Slag,158.6,0,1,REDUCE
+Steel Scrap,Rolling,534,527,4.4,Metal Scrap,72.37,0,1,RECYCLE
+Iron Ore,Casting,596,1521,3.4,Slag,83.37,0,1,REDUCE
+Coal,Rolling,1603,857,8.7,Scale,79.67,0,1,REUSE
+Limestone,Heating,896,866,2.6,Ash,116.04,0,0,REDUCE
+Coke,Casting,1659,1482,8.9,Slag,201.96,0,1,REDUCE
+Coal,Rolling,1615,685,3.0,Metal Scrap,161.12,0,1,RECYCLE
+Iron Ore,Melting,655,1482,10.5,Slag,97.47,0,1,REDUCE
+Iron Ore,Melting,238,1648,6.6,Dust,12.09,1,0,TREATMENT
+Coal,Melting,335,1527,8.5,Slag,53.01,0,1,REDUCE
+Coal,Melting,385,1487,10.4,Dust,19.26,1,0,TREATMENT
+Coke,Melting,402,1598,9.5,Metal Scrap,23.78,0,1,RECYCLE
+Iron Ore,Cutting,1232,786,5.3,Dust,86.34,1,0,TREATMENT
+Coke,Cutting,1034,415,9.5,Scale,82.03,0,1,REUSE
+Coke,Melting,368,1533,6.7,Dust,28.91,1,0,TREATMENT
+Coal,Heating,586,771,10.9,Dust,35.42,1,0,TREATMENT
+Coke,Melting,444,1486,5.6,Metal Scrap,22.28,0,1,RECYCLE
+Steel Scrap,Rolling,610,804,10.4,Metal Scrap,75.52,0,1,RECYCLE
+Coke,Casting,759,1529,11.4,Metal Scrap,76.14,0,1,RECYCLE
+Limestone,Melting,450,1514,6.6,Slag,64.28,0,1,REDUCE
+Iron Ore,Cutting,983,634,3.1,Dust,50.33,1,0,TREATMENT
+Coal,Heating,1204,1216,4.2,Dust,79.27,0,0,REUSE
+Iron Ore,Heating,1121,1022,10.5,Dust,80.29,1,0,TREATMENT
+Limestone,Heating,475,1019,9.0,Dust,25.28,1,0,TREATMENT
+Coke,Cutting,1237,357,5.6,Scale,61.74,0,1,REUSE
+Iron Ore,Melting,1409,1461,2.8,Dust,103.53,1,0,TREATMENT
+Coal,Rolling,1043,679,2.1,Scale,36.07,0,1,REUSE
+Coal,Melting,891,1493,1.7,Dust,45.34,1,0,TREATMENT
+Limestone,Casting,245,1362,5.5,Metal Scrap,12.19,0,1,RECYCLE
+Limestone,Casting,1861,1541,5.1,Scale,182.73,0,1,REUSE
+Iron Ore,Casting,638,1347,4.3,Metal Scrap,51.17,0,1,RECYCLE
+Coke,Melting,1412,1536,4.4,Metal Scrap,123.59,0,1,RECYCLE
+Coal,Casting,1846,1353,6.0,Scale,142.16,0,1,REUSE
+Coke,Cutting,238,828,10.6,Dust,18.16,1,0,TREATMENT
+Coke,Heating,1359,761,7.0,Dust,89.6,1,0,TREATMENT
+Iron Ore,Cutting,1932,722,4.3,Scale,73.32,0,1,REUSE
+Steel Scrap,Melting,702,1529,6.4,Metal Scrap,57.71,0,1,RECYCLE
+Iron Ore,Rolling,1817,911,4.4,Dust,89.31,0,0,REUSE
+Iron Ore,Rolling,1432,652,10.6,Metal Scrap,153.46,0,1,RECYCLE
+Steel Scrap,Cutting,429,812,11.3,Dust,22.1,1,0,TREATMENT
+Coke,Melting,1783,1530,5.0,Metal Scrap,215.0,0,1,RECYCLE
+Iron Ore,Cutting,638,581,6.1,Scale,24.18,0,1,REUSE
+Coke,Heating,1172,952,11.6,Ash,154.86,0,0,REDUCE
+Coke,Melting,1923,1639,8.5,Slag,286.66,0,1,REDUCE
+Coal,Melting,1295,1510,10.5,Dust,97.22,0,0,REUSE
+Steel Scrap,Rolling,630,940,10.8,Metal Scrap,80.61,0,1,RECYCLE
+Iron Ore,Heating,1164,1122,11.2,Dust,80.86,1,0,TREATMENT
+Coal,Heating,1433,1260,9.2,Dust,44.46,1,0,TREATMENT
+Iron Ore,Heating,609,1012,4.8,Ash,73.91,0,0,REDUCE
+Steel Scrap,Casting,1604,1410,9.8,Metal Scrap,204.27,0,1,RECYCLE
+Coal,Rolling,606,543,5.9,Scale,19.06,0,1,REUSE
+Iron Ore,Casting,1525,1513,8.1,Slag,270.55,0,1,REDUCE
+Limestone,Casting,732,1276,2.4,Metal Scrap,70.8,0,1,RECYCLE
+Limestone,Heating,442,929,9.0,Ash,33.87,0,0,REUSE
+Limestone,Cutting,1428,520,11.9,Scale,45.72,0,1,REUSE
+Coal,Cutting,1465,761,11.0,Scale,133.32,0,1,REUSE
+Limestone,Cutting,1660,692,8.9,Dust,38.39,1,0,TREATMENT
+Coal,Casting,1573,1506,9.0,Slag,126.68,0,1,REUSE
+Steel Scrap,Casting,284,1497,3.4,Slag,37.03,0,1,REDUCE
+Coke,Heating,490,966,2.7,Ash,72.2,0,0,REDUCE
+Limestone,Rolling,1995,634,7.9,Metal Scrap,166.74,0,1,RECYCLE
+Steel Scrap,Casting,1947,1536,8.2,Metal Scrap,106.82,0,1,RECYCLE
+Limestone,Heating,437,1206,1.9,Dust,11.69,1,0,TREATMENT
+Coal,Melting,617,1522,3.4,Slag,95.63,0,1,REDUCE
+Iron Ore,Casting,1770,1492,3.4,Slag,185.17,0,1,REUSE
+Iron Ore,Heating,965,808,10.3,Ash,116.54,0,0,REDUCE
+Coal,Casting,1547,1202,5.0,Slag,225.27,0,1,REDUCE
+Coke,Cutting,632,349,9.9,Scale,35.83,0,1,REUSE
+Limestone,Rolling,564,622,11.6,Metal Scrap,70.63,0,1,RECYCLE
+Steel Scrap,Melting,811,1575,9.9,Metal Scrap,57.59,0,1,RECYCLE
+Coal,Casting,609,1450,6.2,Metal Scrap,58.65,0,1,RECYCLE
+Coke,Cutting,1089,736,2.5,Dust,66.62,1,0,TREATMENT
+Coke,Melting,795,1569,6.1,Dust,30.23,1,0,TREATMENT
+Coke,Melting,1328,1469,11.1,Metal Scrap,109.55,0,1,RECYCLE
+Coal,Rolling,721,799,2.4,Dust,48.43,1,0,TREATMENT
+Limestone,Rolling,842,800,9.1,Dust,63.22,1,0,TREATMENT
+Iron Ore,Casting,731,1544,2.6,Scale,45.48,0,1,REUSE
+Limestone,Casting,1686,1449,4.7,Scale,86.3,0,1,REUSE
+Steel Scrap,Cutting,228,495,2.7,Metal Scrap,13.41,0,1,RECYCLE
+Steel Scrap,Heating,1924,1251,3.5,Dust,51.92,1,0,TREATMENT
+Limestone,Heating,1165,720,10.5,Scale,62.18,0,1,REUSE
+Iron Ore,Heating,1051,1207,9.2,Scale,69.3,0,1,REUSE
+Coke,Heating,674,762,7.0,Dust,39.7,1,0,TREATMENT
+Coke,Rolling,1118,857,6.1,Scale,50.73,0,1,REUSE
+Coal,Casting,1947,1536,6.4,Metal Scrap,153.89,0,1,RECYCLE
+Coal,Heating,1837,865,8.0,Dust,55.84,1,0,TREATMENT
+Limestone,Heating,821,940,3.7,Ash,62.46,0,0,REUSE
+Coke,Melting,1852,1466,5.0,Slag,262.53,0,1,REDUCE
+Coal,Melting,1777,1592,4.3,Slag,293.81,0,1,REDUCE
+Limestone,Heating,1923,813,11.7,Scale,125.98,0,1,REUSE
+Steel Scrap,Melting,1983,1502,11.1,Slag,303.07,0,1,REDUCE
+Steel Scrap,Rolling,885,919,2.9,Scale,76.68,0,1,REUSE
+Coal,Rolling,1234,587,2.4,Metal Scrap,100.57,0,1,RECYCLE
+Coke,Heating,1812,933,2.9,Dust,128.91,1,0,TREATMENT
+Iron Ore,Heating,498,710,9.0,Scale,20.67,0,1,REUSE
+Iron Ore,Heating,1754,737,8.4,Scale,150.73,0,1,REUSE
+Coke,Rolling,1058,705,10.8,Dust,78.88,1,0,TREATMENT
+Coke,Casting,500,1406,6.2,Slag,84.38,0,1,REDUCE
+Limestone,Cutting,817,386,1.9,Scale,55.44,0,1,REUSE
+Steel Scrap,Melting,1247,1591,4.8,Dust,84.54,1,0,TREATMENT
+Coal,Heating,1234,813,9.2,Dust,80.7,1,0,TREATMENT
+Coke,Melting,1128,1536,11.8,Metal Scrap,108.92,0,1,RECYCLE
+Coke,Cutting,917,606,4.5,Dust,58.92,1,0,TREATMENT
+Steel Scrap,Rolling,1130,550,3.0,Metal Scrap,54.46,0,1,RECYCLE
+Limestone,Melting,956,1623,7.0,Metal Scrap,112.7,0,1,RECYCLE
+Limestone,Heating,1698,1126,10.2,Ash,162.62,0,0,REUSE
+Coke,Melting,1622,1504,6.3,Slag,250.84,0,1,REDUCE
+Limestone,Melting,447,1544,7.5,Slag,59.13,0,1,REDUCE
+Iron Ore,Cutting,491,731,2.0,Scale,18.93,0,1,REUSE
+Coal,Melting,1982,1461,5.9,Metal Scrap,168.94,0,1,RECYCLE
+Coke,Cutting,1760,441,6.8,Scale,63.8,0,1,REUSE
+Coke,Casting,1038,1398,3.9,Metal Scrap,46.28,0,1,RECYCLE
+Iron Ore,Cutting,1648,325,7.5,Dust,41.38,1,0,TREATMENT
+Iron Ore,Casting,1268,1296,9.4,Scale,39.72,0,1,REUSE
+Steel Scrap,Cutting,1899,754,2.4,Dust,136.19,1,0,TREATMENT
+Limestone,Melting,1960,1585,4.8,Dust,72.76,0,0,REUSE
+Steel Scrap,Rolling,1034,847,3.3,Dust,39.17,1,0,TREATMENT
+Coal,Rolling,969,982,10.2,Scale,63.57,0,1,REUSE
+Coke,Heating,435,975,2.1,Dust,25.24,1,0,TREATMENT
+Coke,Casting,1582,1251,4.1,Scale,141.18,0,1,REUSE
+Coke,Cutting,1803,445,5.4,Metal Scrap,169.04,0,1,RECYCLE
+Iron Ore,Heating,1898,996,8.4,Ash,186.42,0,0,REUSE
+Limestone,Rolling,1925,823,3.7,Dust,46.58,1,0,TREATMENT
+Steel Scrap,Casting,772,1421,3.7,Scale,37.28,0,1,REUSE
+Limestone,Rolling,703,839,11.8,Metal Scrap,95.54,0,1,RECYCLE
+Iron Ore,Casting,1175,1202,11.0,Scale,67.56,0,1,REUSE
+Iron Ore,Melting,1303,1457,10.9,Metal Scrap,68.2,0,1,RECYCLE
+Limestone,Cutting,1918,308,2.8,Scale,95.29,0,1,REUSE
+Coal,Cutting,384,610,10.0,Metal Scrap,34.32,0,1,RECYCLE
+Coke,Cutting,214,500,11.8,Dust,10.62,1,0,TREATMENT
+Coke,Casting,1357,1289,2.2,Slag,209.79,0,1,REDUCE
+Coal,Cutting,1936,323,11.9,Dust,141.3,1,0,TREATMENT
+Iron Ore,Rolling,1085,932,11.9,Metal Scrap,99.64,0,1,RECYCLE
+Steel Scrap,Melting,769,1557,7.1,Dust,41.76,1,0,TREATMENT
+Limestone,Melting,711,1500,3.2,Dust,32.65,0,0,REUSE
+Coal,Rolling,706,555,6.5,Metal Scrap,86.25,0,1,RECYCLE
+Coke,Casting,1098,1248,8.1,Scale,101.35,0,1,REUSE
+Iron Ore,Cutting,326,752,2.1,Dust,17.46,1,0,TREATMENT
+Iron Ore,Casting,1740,1410,3.9,Scale,104.34,0,1,REUSE
+Coke,Casting,407,1373,8.3,Scale,15.14,0,1,REUSE
+Coke,Melting,1414,1499,11.0,Slag,203.24,0,1,REDUCE
+Steel Scrap,Cutting,1832,345,2.1,Scale,129.81,0,1,REUSE
+Coke,Cutting,501,780,4.7,Scale,20.1,0,1,REUSE
+Steel Scrap,Casting,1877,1486,10.5,Metal Scrap,258.37,0,1,RECYCLE
+Steel Scrap,Heating,1622,1178,7.8,Dust,61.6,1,0,TREATMENT
+Iron Ore,Heating,649,703,8.2,Scale,62.75,0,1,REUSE
+Coal,Heating,620,1109,3.4,Ash,32.86,0,0,REUSE
+Steel Scrap,Casting,1767,1384,2.0,Slag,176.55,0,1,REUSE
+Coke,Cutting,565,500,1.7,Scale,48.09,0,1,REUSE
+Iron Ore,Rolling,630,656,6.3,Metal Scrap,66.84,0,1,RECYCLE
+Limestone,Melting,442,1486,10.8,Slag,70.49,0,1,REDUCE
+Steel Scrap,Melting,1762,1607,7.7,Metal Scrap,96.66,0,1,RECYCLE
+Steel Scrap,Casting,1396,1450,3.7,Slag,221.22,0,1,REDUCE
+Coke,Rolling,1221,765,6.4,Metal Scrap,113.0,0,1,RECYCLE
+Coke,Heating,1506,1297,8.3,Ash,205.29,0,0,REDUCE
+Limestone,Casting,521,1391,4.2,Slag,48.68,0,1,REUSE
+Limestone,Casting,1472,1372,6.0,Metal Scrap,112.98,0,1,RECYCLE
+Limestone,Cutting,743,377,5.3,Metal Scrap,67.0,0,1,RECYCLE
+Steel Scrap,Melting,442,1468,5.3,Metal Scrap,26.37,0,1,RECYCLE
+Coal,Cutting,1645,441,12.0,Dust,62.46,0,0,REUSE
+Limestone,Heating,1883,1293,9.5,Ash,237.48,0,0,REDUCE
+Steel Scrap,Cutting,1171,539,6.9,Dust,79.06,1,0,TREATMENT
+Limestone,Cutting,1098,760,10.5,Metal Scrap,107.33,0,1,RECYCLE
+Coal,Rolling,661,714,6.0,Metal Scrap,72.08,0,1,RECYCLE
+Iron Ore,Cutting,514,638,7.5,Dust,22.04,1,0,TREATMENT
+Limestone,Cutting,1172,411,5.0,Scale,49.73,0,1,REUSE
+Coke,Heating,254,891,3.6,Dust,6.15,1,0,TREATMENT
+Steel Scrap,Rolling,1960,965,5.8,Scale,112.17,0,1,REUSE
+Steel Scrap,Cutting,1982,510,4.8,Dust,76.54,1,0,TREATMENT
+Limestone,Rolling,613,503,11.9,Metal Scrap,48.99,0,1,RECYCLE
+Limestone,Heating,1147,1289,1.9,Ash,109.69,0,0,REUSE
+Coal,Heating,1455,879,5.9,Ash,139.36,0,0,REUSE
+Coke,Melting,1005,1628,11.4,Slag,169.4,0,1,REDUCE
+Iron Ore,Cutting,1210,721,11.9,Dust,60.82,1,0,TREATMENT
+Steel Scrap,Rolling,624,759,2.0,Scale,51.3,0,1,REUSE
+Steel Scrap,Heating,277,710,4.1,Scale,9.63,0,1,REUSE
+Coke,Cutting,1661,748,3.0,Scale,84.03,0,1,REUSE
+Coke,Heating,544,779,8.5,Ash,46.68,0,0,REUSE
+Coke,Cutting,1105,348,10.3,Dust,48.0,1,0,TREATMENT
+Iron Ore,Melting,1781,1546,9.6,Slag,209.2,0,1,REUSE
+Coal,Cutting,1592,364,3.8,Metal Scrap,195.89,0,1,RECYCLE
+Iron Ore,Rolling,860,787,8.1,Dust,23.43,1,0,TREATMENT
+Steel Scrap,Melting,1023,1617,4.8,Dust,37.55,1,0,TREATMENT
+Steel Scrap,Heating,817,1211,11.8,Ash,116.2,0,0,REDUCE
+Iron Ore,Casting,864,1523,8.8,Scale,71.99,0,1,REUSE
+Coal,Heating,338,1043,1.7,Scale,26.81,0,1,REUSE
+Iron Ore,Cutting,243,427,4.7,Dust,6.87,1,0,TREATMENT
+Limestone,Cutting,1514,338,4.0,Dust,60.14,1,0,TREATMENT
+Iron Ore,Casting,1821,1412,8.3,Metal Scrap,114.54,0,1,RECYCLE
+Iron Ore,Cutting,1841,527,7.9,Scale,118.59,0,1,REUSE
+Steel Scrap,Melting,1499,1486,11.4,Slag,133.67,0,1,REUSE
+Iron Ore,Heating,1684,1178,4.8,Scale,118.47,0,1,REUSE
+Steel Scrap,Rolling,1966,900,6.6,Metal Scrap,111.62,0,1,RECYCLE
+Steel Scrap,Heating,240,1090,6.0,Ash,26.28,0,0,REUSE
+Coal,Heating,1149,1013,6.3,Dust,72.26,0,0,REUSE
+Iron Ore,Melting,1964,1578,9.2,Dust,153.64,1,0,TREATMENT
+Coke,Melting,1037,1459,11.9,Slag,122.87,0,1,REUSE
+Coal,Casting,1652,1450,8.2,Metal Scrap,173.61,0,1,RECYCLE
+Iron Ore,Rolling,1492,861,8.6,Dust,114.37,1,0,TREATMENT
+Coke,Cutting,225,419,9.6,Dust,17.65,0,0,REUSE
+Limestone,Cutting,1899,737,4.2,Scale,154.53,0,1,REUSE
+Iron Ore,Melting,1502,1596,9.7,Dust,97.48,1,0,TREATMENT
+Steel Scrap,Heating,203,799,2.2,Scale,8.6,0,1,REUSE
+Steel Scrap,Cutting,605,798,3.4,Metal Scrap,73.47,0,1,RECYCLE
+Steel Scrap,Rolling,1985,709,6.1,Dust,49.91,1,0,TREATMENT
+Iron Ore,Casting,680,1444,6.6,Slag,55.05,0,1,REUSE
+Iron Ore,Melting,632,1583,9.8,Dust,47.99,1,0,TREATMENT
+Limestone,Rolling,959,849,10.8,Metal Scrap,128.6,0,1,RECYCLE
+Coal,Rolling,1851,551,1.5,Dust,39.87,1,0,TREATMENT
+Steel Scrap,Rolling,1125,816,8.7,Metal Scrap,119.28,0,1,RECYCLE
+Coal,Melting,1497,1542,10.7,Metal Scrap,126.39,0,1,RECYCLE
+Iron Ore,Rolling,1076,980,11.3,Metal Scrap,135.26,0,1,RECYCLE
+Steel Scrap,Cutting,1981,832,10.7,Dust,75.44,1,0,TREATMENT
+Limestone,Cutting,1113,418,6.6,Dust,66.32,1,0,TREATMENT
+Iron Ore,Cutting,868,692,9.5,Metal Scrap,92.52,0,1,RECYCLE
+Coke,Heating,385,1040,10.7,Scale,30.89,0,1,REUSE
+Limestone,Casting,1953,1423,10.0,Slag,206.84,0,1,REUSE
+Steel Scrap,Melting,1373,1544,2.8,Dust,32.56,0,0,REUSE
+Limestone,Rolling,1779,686,9.9,Scale,120.4,0,1,REUSE
+Limestone,Rolling,496,917,11.4,Scale,37.98,0,1,REUSE
+Iron Ore,Casting,855,1358,6.8,Scale,75.25,0,1,REUSE
+Limestone,Rolling,1642,994,5.5,Metal Scrap,183.37,0,1,RECYCLE
+Iron Ore,Cutting,1954,799,9.1,Scale,133.57,0,1,REUSE
+Coal,Heating,1588,1184,11.9,Dust,98.11,0,0,REUSE
+Limestone,Melting,468,1532,9.4,Metal Scrap,21.25,0,1,RECYCLE
+Coke,Cutting,1104,794,4.6,Metal Scrap,132.96,0,1,RECYCLE
+Coke,Melting,1589,1487,5.5,Dust,65.68,0,0,REUSE
+Iron Ore,Casting,1531,1373,7.7,Slag,218.47,0,1,REDUCE
+Coke,Cutting,1536,684,9.6,Dust,90.65,1,0,TREATMENT
+Coal,Melting,445,1479,2.4,Dust,24.57,1,0,TREATMENT
+Iron Ore,Casting,570,1396,6.6,Scale,45.58,0,1,REUSE
+Coke,Cutting,1030,320,5.6,Dust,72.34,0,0,REUSE
+Iron Ore,Cutting,1548,420,3.4,Dust,60.15,1,0,TREATMENT
+Steel Scrap,Melting,1351,1515,10.4,Slag,119.51,0,1,REUSE
+Iron Ore,Cutting,815,347,11.4,Dust,23.14,1,0,TREATMENT
+Coal,Casting,1302,1461,3.7,Slag,190.43,0,1,REDUCE
+Steel Scrap,Cutting,1433,521,7.7,Scale,81.29,0,1,REUSE
+Steel Scrap,Heating,1134,785,11.4,Scale,92.18,0,1,REUSE
+Steel Scrap,Rolling,1354,836,8.3,Dust,107.71,1,0,TREATMENT
+Coke,Cutting,358,576,2.8,Metal Scrap,28.88,0,1,RECYCLE
+Coal,Cutting,1979,531,4.4,Metal Scrap,270.88,0,1,RECYCLE
+Steel Scrap,Casting,1691,1356,7.7,Metal Scrap,126.64,0,1,RECYCLE
+Iron Ore,Melting,549,1531,11.4,Dust,36.96,0,0,REUSE
+Limestone,Heating,1413,830,4.2,Scale,115.13,0,1,REUSE
+Iron Ore,Rolling,1648,898,4.1,Dust,67.96,1,0,TREATMENT
+Limestone,Casting,1671,1317,4.7,Slag,292.0,0,1,REDUCE
+Steel Scrap,Melting,538,1597,2.1,Metal Scrap,71.53,0,1,RECYCLE
+Coke,Cutting,1182,809,6.9,Dust,67.35,1,0,TREATMENT
+Limestone,Casting,1735,1376,4.1,Scale,135.13,0,1,REUSE
+Iron Ore,Casting,1118,1286,8.6,Scale,61.19,0,1,REUSE
+Iron Ore,Heating,1214,1088,3.3,Ash,161.67,0,0,REDUCE
+Coal,Rolling,1189,650,4.3,Scale,113.33,0,1,REUSE
+Coke,Melting,1148,1608,10.4,Slag,132.68,0,1,REUSE
+Steel Scrap,Heating,926,709,2.6,Dust,41.34,1,0,TREATMENT
+Coal,Cutting,1163,704,5.4,Scale,70.59,0,1,REUSE
+Limestone,Cutting,486,662,9.3,Metal Scrap,61.75,0,1,RECYCLE
+Limestone,Heating,1723,1039,11.0,Ash,251.51,0,0,REDUCE
+Limestone,Casting,1214,1549,9.0,Metal Scrap,143.29,0,1,RECYCLE
+Limestone,Cutting,424,410,9.8,Metal Scrap,38.16,0,1,RECYCLE
+Coal,Heating,1422,708,6.1,Dust,81.13,1,0,TREATMENT
+Coal,Melting,1969,1517,11.9,Slag,288.72,0,1,REDUCE
+Coke,Casting,571,1296,11.9,Scale,28.08,0,1,REUSE
+Steel Scrap,Cutting,1073,318,8.0,Metal Scrap,83.73,0,1,RECYCLE
+Steel Scrap,Rolling,1072,745,2.1,Metal Scrap,75.5,0,1,RECYCLE
+Limestone,Cutting,855,348,3.4,Metal Scrap,97.88,0,1,RECYCLE
+Iron Ore,Heating,578,958,11.5,Dust,35.25,1,0,TREATMENT
+Coal,Rolling,1721,898,7.7,Dust,74.08,1,0,TREATMENT
+Coke,Melting,284,1600,11.7,Metal Scrap,16.84,0,1,RECYCLE
+Coke,Rolling,817,871,6.5,Scale,65.21,0,1,REUSE
+Coke,Rolling,949,729,8.1,Scale,61.94,0,1,REUSE
+Iron Ore,Cutting,1427,580,8.8,Metal Scrap,193.47,0,1,RECYCLE
+Limestone,Heating,1602,1245,10.6,Ash,141.64,0,0,REUSE
+Coal,Cutting,576,303,3.2,Metal Scrap,23.55,0,1,RECYCLE
+Coke,Rolling,821,936,3.8,Dust,42.7,1,0,TREATMENT
+Coal,Cutting,753,352,8.2,Metal Scrap,45.93,0,1,RECYCLE
+Coal,Rolling,370,984,8.9,Dust,13.95,1,0,TREATMENT
+Iron Ore,Rolling,649,874,11.6,Scale,62.13,0,1,REUSE
+Coke,Melting,1679,1640,8.7,Metal Scrap,172.3,0,1,RECYCLE
+Coal,Rolling,617,797,8.1,Metal Scrap,38.98,0,1,RECYCLE
+Iron Ore,Heating,571,1170,3.4,Ash,70.2,0,0,REDUCE
+Steel Scrap,Cutting,1874,703,8.7,Metal Scrap,88.46,0,1,RECYCLE
+Iron Ore,Casting,481,1206,7.8,Metal Scrap,24.53,0,1,RECYCLE
+Steel Scrap,Cutting,1777,385,4.3,Dust,119.95,0,0,REUSE
+Iron Ore,Cutting,485,791,9.5,Scale,33.0,0,1,REUSE
+Coal,Casting,452,1210,10.2,Slag,60.78,0,1,REDUCE
+Steel Scrap,Melting,664,1559,5.5,Dust,28.61,0,0,REUSE
+Iron Ore,Heating,547,812,3.9,Dust,41.24,0,0,REUSE
+Coke,Cutting,564,738,7.1,Dust,34.53,1,0,TREATMENT
+Iron Ore,Rolling,1222,838,5.4,Metal Scrap,135.8,0,1,RECYCLE
+Steel Scrap,Cutting,855,451,5.6,Dust,22.91,1,0,TREATMENT
+Steel Scrap,Melting,861,1482,3.4,Dust,67.48,1,0,TREATMENT
+Steel Scrap,Cutting,984,728,7.3,Dust,42.39,1,0,TREATMENT
+Coke,Cutting,1639,389,4.0,Metal Scrap,204.97,0,1,RECYCLE
+Iron Ore,Melting,915,1542,10.4,Slag,100.16,0,1,REUSE
+Steel Scrap,Cutting,1895,529,2.1,Metal Scrap,207.65,0,1,RECYCLE
+Limestone,Rolling,310,859,2.6,Dust,6.76,1,0,TREATMENT
+Iron Ore,Melting,1365,1556,3.1,Slag,173.32,0,1,REDUCE
+Coal,Heating,1800,713,4.5,Ash,198.75,0,0,REUSE
+Limestone,Heating,1592,1165,7.3,Dust,72.31,0,0,REUSE
+Coke,Heating,456,916,5.7,Ash,56.82,0,0,REDUCE
+Limestone,Heating,841,1114,10.2,Ash,77.73,0,0,REUSE
+Coal,Casting,1794,1371,1.8,Metal Scrap,90.86,0,1,RECYCLE
+Steel Scrap,Casting,613,1526,11.3,Slag,65.54,0,1,REUSE
+Iron Ore,Melting,844,1473,11.4,Slag,150.28,0,1,REDUCE
+Limestone,Rolling,465,859,8.6,Metal Scrap,53.08,0,1,RECYCLE
+Coke,Heating,1176,1300,10.6,Ash,113.26,0,0,REUSE
+Steel Scrap,Cutting,1853,444,9.6,Metal Scrap,167.07,0,1,RECYCLE
+Coal,Heating,1808,834,5.1,Dust,113.48,1,0,TREATMENT
+Coke,Casting,353,1278,7.5,Metal Scrap,14.65,0,1,RECYCLE
+Iron Ore,Heating,392,1165,4.8,Dust,9.94,0,0,REUSE
+Coal,Heating,724,1152,8.3,Ash,71.55,0,0,REUSE
+Limestone,Casting,1593,1266,6.1,Scale,104.21,0,1,REUSE
+Coal,Melting,1471,1614,2.1,Slag,220.61,0,1,REDUCE
+Coke,Heating,1948,774,3.8,Dust,101.5,1,0,TREATMENT
+Steel Scrap,Melting,1012,1646,6.0,Dust,49.77,1,0,TREATMENT
+Coal,Heating,278,1258,3.1,Dust,22.04,1,0,TREATMENT
+Coal,Heating,1169,918,2.1,Ash,90.0,0,0,REUSE
+Iron Ore,Rolling,1029,541,4.6,Dust,75.72,1,0,TREATMENT
+Limestone,Rolling,1742,652,3.2,Metal Scrap,153.58,0,1,RECYCLE
+Limestone,Rolling,1619,792,5.6,Scale,114.13,0,1,REUSE
+Steel Scrap,Rolling,1560,921,11.4,Dust,115.11,1,0,TREATMENT
+Coal,Melting,1822,1622,5.8,Metal Scrap,252.94,0,1,RECYCLE
+Coke,Melting,274,1505,9.3,Slag,33.43,0,1,REDUCE
+Steel Scrap,Casting,229,1389,10.0,Slag,25.23,0,1,REUSE
+Limestone,Heating,1040,1060,5.2,Scale,64.6,0,1,REUSE
+Coal,Cutting,1332,466,7.2,Scale,105.42,0,1,REUSE
+Iron Ore,Melting,1850,1476,2.4,Slag,262.01,0,1,REDUCE
+Iron Ore,Heating,1230,1295,10.0,Scale,69.71,0,1,REUSE
+Steel Scrap,Heating,454,1059,11.7,Dust,29.27,1,0,TREATMENT
+Steel Scrap,Casting,780,1337,10.7,Metal Scrap,101.61,0,1,RECYCLE
+Limestone,Melting,231,1456,3.1,Dust,9.02,1,0,TREATMENT
+Limestone,Cutting,1338,700,3.5,Dust,61.21,1,0,TREATMENT
+Steel Scrap,Heating,851,1229,3.2,Ash,85.46,0,0,REUSE
+Coal,Casting,525,1365,3.6,Slag,43.35,0,1,REUSE
+Coke,Melting,1371,1547,1.8,Metal Scrap,117.04,0,1,RECYCLE
+Steel Scrap,Rolling,596,774,10.3,Dust,35.5,0,0,REUSE
+Iron Ore,Casting,1975,1252,2.7,Scale,69.95,0,1,REUSE
+Coal,Cutting,1000,403,6.7,Metal Scrap,88.65,0,1,RECYCLE
+Coal,Heating,1855,864,3.4,Ash,209.84,0,0,REUSE
+Coal,Rolling,1191,814,7.8,Scale,38.19,0,1,REUSE
+Iron Ore,Casting,1248,1278,3.8,Metal Scrap,77.0,0,1,RECYCLE
+Steel Scrap,Rolling,760,746,3.6,Scale,49.18,0,1,REUSE
+Coke,Heating,595,956,3.3,Scale,50.88,0,1,REUSE
+Coke,Rolling,539,906,3.7,Dust,34.94,1,0,TREATMENT
+Coke,Heating,1079,904,7.5,Dust,79.16,1,0,TREATMENT
+Limestone,Rolling,1436,923,10.7,Dust,56.52,1,0,TREATMENT
+Iron Ore,Cutting,1545,680,5.4,Scale,96.68,0,1,REUSE
+Coal,Cutting,1350,367,5.5,Dust,85.02,0,0,REUSE
+Iron Ore,Casting,1523,1415,8.7,Metal Scrap,109.67,0,1,RECYCLE
+Coal,Heating,444,827,6.3,Scale,33.33,0,1,REUSE
+Coke,Melting,1145,1522,2.9,Dust,46.08,1,0,TREATMENT
+Limestone,Rolling,762,662,9.4,Metal Scrap,89.51,0,1,RECYCLE
+Limestone,Heating,1938,824,10.4,Scale,192.92,0,1,REUSE
+Limestone,Cutting,548,390,3.5,Scale,18.45,0,1,REUSE
+Iron Ore,Melting,298,1527,2.3,Dust,18.45,1,0,TREATMENT
+Iron Ore,Cutting,853,451,9.4,Scale,54.13,0,1,REUSE
+Limestone,Rolling,859,895,9.2,Scale,76.01,0,1,REUSE
+Steel Scrap,Cutting,1623,379,2.3,Scale,70.04,0,1,REUSE
+Iron Ore,Rolling,627,916,7.7,Dust,39.19,0,0,REUSE
+Iron Ore,Cutting,648,672,5.5,Scale,32.04,0,1,REUSE
+Steel Scrap,Rolling,1981,795,8.3,Scale,123.34,0,1,REUSE
+Coal,Melting,1175,1619,7.1,Dust,53.92,1,0,TREATMENT
+Coke,Rolling,308,725,4.4,Scale,13.32,0,1,REUSE
+Steel Scrap,Casting,765,1471,7.9,Scale,34.71,0,1,REUSE
+Iron Ore,Melting,1378,1518,4.0,Metal Scrap,86.33,0,1,RECYCLE
+Iron Ore,Cutting,1703,574,6.7,Metal Scrap,127.32,0,1,RECYCLE
+Iron Ore,Cutting,1230,788,9.3,Dust,38.43,1,0,TREATMENT
+Iron Ore,Heating,1076,1042,1.7,Dust,22.15,1,0,TREATMENT
+Iron Ore,Heating,1988,953,6.5,Ash,296.29,0,0,REDUCE
+Steel Scrap,Cutting,1787,396,2.5,Dust,94.25,1,0,TREATMENT
+Limestone,Melting,1895,1540,4.7,Dust,140.48,1,0,TREATMENT
+Coke,Melting,502,1555,10.5,Metal Scrap,38.01,0,1,RECYCLE
+Limestone,Rolling,622,881,2.4,Metal Scrap,84.93,0,1,RECYCLE
+Limestone,Casting,558,1335,11.1,Metal Scrap,44.14,0,1,RECYCLE
+Iron Ore,Casting,1265,1375,10.3,Slag,156.03,0,1,REDUCE
+Iron Ore,Heating,1603,850,6.4,Ash,169.62,0,0,REUSE
+Iron Ore,Rolling,231,732,1.9,Metal Scrap,12.09,0,1,RECYCLE
+Iron Ore,Melting,714,1485,5.2,Dust,38.3,1,0,TREATMENT
+Steel Scrap,Cutting,1084,382,4.6,Metal Scrap,81.8,0,1,RECYCLE
+Iron Ore,Rolling,818,805,4.8,Dust,23.19,1,0,TREATMENT
+Limestone,Casting,608,1354,4.7,Metal Scrap,62.52,0,1,RECYCLE
+Limestone,Melting,483,1584,6.1,Dust,19.92,0,0,REUSE
+Limestone,Melting,1344,1456,11.6,Dust,90.31,1,0,TREATMENT
+Coke,Casting,1358,1350,2.1,Metal Scrap,145.32,0,1,RECYCLE
+Iron Ore,Melting,312,1519,10.2,Metal Scrap,31.02,0,1,RECYCLE
+Iron Ore,Melting,1716,1599,8.6,Metal Scrap,189.03,0,1,RECYCLE
+Steel Scrap,Cutting,1583,458,4.7,Scale,69.73,0,1,REUSE
+Iron Ore,Melting,513,1604,10.7,Metal Scrap,31.0,0,1,RECYCLE
+Iron Ore,Melting,814,1553,6.6,Slag,131.89,0,1,REDUCE
+Coke,Melting,1085,1487,8.2,Slag,102.17,0,1,REUSE
+Steel Scrap,Heating,1183,996,4.5,Ash,138.14,0,0,REUSE
+Iron Ore,Heating,1053,1135,3.1,Dust,40.19,0,0,REUSE

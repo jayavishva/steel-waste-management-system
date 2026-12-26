@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% block title %}Prediction Result{% endblock %}
+{% block page_title %}Prediction Result{% endblock %}
+
+{% block content %}
+<div style="max-width:780px; margin:0 auto;">
+
+  <!-- ── Strategy Result Box ── -->
+  <div class="result-box" style="background:{{ meta.bg }}; border-left:6px solid {{ meta.color }};">
+    <div class="result-title" style="color:{{ meta.color }};">
+      {{ meta.icon }} Recommended Strategy: {{ strategy }}
+    </div>
+    <p style="color:#444; margin-bottom:12px;">{{ meta.description }}</p>
+    <div style="background:rgba(0,0,0,.06); border-radius:8px; padding:12px 16px;">
+      <b style="color:{{ meta.color }};">📋 Action Required:</b><br>
+      <span style="color:#333;">{{ meta.action }}</span>
+    </div>
+
+    <!-- Confidence -->
+    <div class="confidence-bar-wrap">
+      <div style="display:flex; justify-content:space-between; font-size:.82rem; color:#666;">
+        <span>Model Confidence</span>
+        <b style="color:{{ meta.color }};">{{ confidence }}%</b>
+      </div>
+      <div class="confidence-bar-bg">
+        <div class="confidence-bar-fill" style="width:{{ confidence }}%; background:{{ meta.color }};"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Input Summary ── -->
+  <div class="card">
+    <div class="card-title">📝 Input Summary</div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+      <div style="background:#f9f9f9; padding:12px; border-radius:8px;">
+        <div style="font-size:.75rem; color:#999; text-transform:uppercase; letter-spacing:.05em;">Raw Material</div>
+        <div style="font-weight:600; margin-top:3px;">{{ data.raw_material }}</div>
+      </div>
+      <div style="background:#f9f9f9; padding:12px; border-radius:8px;">
+        <div style="font-size:.75rem; color:#999; text-transform:uppercase; letter-spacing:.05em;">Production Process</div>
+        <div style="font-weight:600; margin-top:3px;">{{ data.production_process }}</div>
+      </div>
+      <div style="background:#f9f9f9; padding:12px; border-radius:8px;">
+        <div style="font-size:.75rem; color:#999; text-transform:uppercase; letter-spacing:.05em;">Material Quantity</div>
+        <div style="font-weight:600; margin-top:3px;">{{ data.material_quantity_kg }} kg</div>
+      </div>
+      <div style="background:#f9f9f9; padding:12px; border-radius:8px;">
+        <div style="font-size:.75rem; color:#999; text-transform:uppercase; letter-spacing:.05em;">Temperature</div>
+        <div style="font-weight:600; margin-top:3px;">{{ data.temperature_c }} °C</div>
+      </div>
+      <div style="background:#f9f9f9; padding:12px; border-radius:8px;">
+        <div style="font-size:.75rem; color:#999; text-transform:uppercase; letter-spacing:.05em;">Production Time</div>
+        <div style="font-weight:600; margin-top:3px;">{{ data.production_time_hr }} hours</div>
+      </div>
+      <div style="background:#f9f9f9; padding:12px; border-radius:8px;">
+        <div style="font-size:.75rem; color:#999; text-transform:uppercase; letter-spacing:.05em;">Waste Type</div>
+        <div style="font-weight:600; margin-top:3px;">{{ data.waste_type }}</div>
+      </div>
+      <div style="background:#f9f9f9; padding:12px; border-radius:8px;">
+        <div style="font-size:.75rem; color:#999; text-transform:uppercase; letter-spacing:.05em;">Waste Quantity</div>
+        <div style="font-weight:600; margin-top:3px;">{{ data.waste_quantity_kg }} kg</div>
+      </div>
+      <div style="background:#f9f9f9; padding:12px; border-radius:8px;">
+        <div style="font-size:.75rem; color:#999; text-transform:uppercase; letter-spacing:.05em;">Properties</div>
+        <div style="font-weight:600; margin-top:3px;">
+          {% if data.hazardous %}⚠️ Hazardous&nbsp;{% endif %}
+          {% if data.recyclable %}♻️ Recyclable{% endif %}
+          {% if not data.hazardous and not data.recyclable %}Standard{% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Actions ── -->
+  <div style="display:flex; gap:14px; flex-wrap:wrap; margin-bottom:30px;">
+    <a href="{% url 'predict' %}" class="btn btn-primary">🔮 Predict Another</a>
+    <a href="{% url 'history' %}" class="btn btn-outline">📋 View History</a>
+    <a href="{% url 'dashboard' %}" class="btn btn-outline">📊 Dashboard</a>
+  </div>
+</div>
+{% endblock %}

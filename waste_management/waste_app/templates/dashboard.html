@@ -1,0 +1,178 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard — SteelWasteAI{% endblock %}
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<!-- ── Stat Cards ── -->
+<div class="stats-row">
+  <div class="stat-card">
+    <div class="stat-icon" style="background:#e8f5e9;">🗃️</div>
+    <div>
+      <div class="stat-value">{{ total_records }}</div>
+      <div class="stat-label">Dataset Records</div>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon" style="background:#e3f2fd;">🎯</div>
+    <div>
+      <div class="stat-value">{{ accuracy }}%</div>
+      <div class="stat-label">LDA Model Accuracy</div>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon" style="background:#fff3e0;">🔮</div>
+    <div>
+      <div class="stat-value">{{ total_predictions }}</div>
+      <div class="stat-label">Total Predictions Made</div>
+    </div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon" style="background:#ffebee;">📈</div>
+    <div>
+      <div class="stat-value">{{ avg_confidence }}%</div>
+      <div class="stat-label">Avg. Confidence Score</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Charts Row ── -->
+<div class="charts-row">
+  <div class="card">
+    <div class="card-title">📊 Strategy Distribution (Dataset)</div>
+    <div class="chart-box">
+      <canvas id="strategyChart"></canvas>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-title">🗑️ Waste Type Distribution</div>
+    <div class="chart-box">
+      <canvas id="wasteTypeChart"></canvas>
+    </div>
+  </div>
+</div>
+
+<div class="charts-row">
+  <div class="card">
+    <div class="card-title fas fa-cubes">🪨 Raw Material Breakdown</div>
+    <div class="chart-box">
+      <canvas id="materialChart"></canvas>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-title">⚙️ Production Process Breakdown</div>
+    <div class="chart-box">
+      <canvas id="processChart"></canvas>
+    </div>
+  </div>
+</div>
+
+<!-- ── Recent Predictions ── -->
+<div class="card">
+  <div class="card-title">🕐 Recent Predictions</div>
+  {% if recent %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th><th>Material</th><th>Process</th>
+          <th>Waste Type</th><th>Strategy</th><th>Confidence</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in recent %}
+        <tr>
+          <td>{{ r.created_at|date:"d M Y, H:i" }}</td>
+          <td>{{ r.raw_material }}</td>
+          <td>{{ r.production_process }}</td>
+          <td>{{ r.waste_type }}</td>
+          <td><span class="badge badge-{{ r.predicted_strategy }}">{{ r.predicted_strategy }}</span></td>
+          <td>{{ r.confidence }}%</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div style="margin-top:14px;">
+    <a href="{% url 'history' %}" class="btn btn-outline btn-sm">View All →</a>
+  </div>
+  {% else %}
+  <p style="color:#999; text-align:center; padding:30px 0;">
+    No predictions yet. <a href="{% url 'predict' %}">Make your first prediction →</a>
+  </p>
+  {% endif %}
+</div>
+
+<!-- ── Quick Action ── -->
+<div style="text-align:center; padding:10px 0 20px;">
+  <a href="{% url 'predict' %}" class="btn btn-primary" style="font-size:1rem; padding:14px 36px;">
+    🔮 Predict Waste Strategy
+  </a>
+</div>
+
+<script>
+const COLORS = {
+  REDUCE:    '#1565c0',
+  RECYCLE:   '#2e7d32',
+  REUSE:     '#e65100',
+  TREATMENT: '#b71c1c',
+};
+const PALETTE = ['#4caf50','#1976d2','#ff9800','#9c27b0','#f44336'];
+
+function makeDonut(id, dataObj, colorMap) {
+  const labels = Object.keys(dataObj);
+  const values = Object.values(dataObj);
+  const colors = colorMap
+    ? labels.map(l => colorMap[l] || '#999')
+    : PALETTE.slice(0, labels.length);
+
+  new Chart(document.getElementById(id), {
+    type: 'doughnut',
+    data: {
+      labels,
+      datasets: [{ data: values, backgroundColor: colors, borderWidth: 2 }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: { position: 'right', labels: { font: { size: 11 }, boxWidth: 14 } }
+      }
+    }
+  });
+}
+
+function makeBar(id, dataObj) {
+  const labels = Object.keys(dataObj);
+  const values = Object.values(dataObj);
+  new Chart(document.getElementById(id), {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [{
+        data: values,
+        backgroundColor: PALETTE.slice(0, labels.length),
+        borderRadius: 6,
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        y: { beginAtZero: true, grid: { color: '#f0f0f0' } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+}
+
+const strategyDist = {{ strategy_dist|safe }};
+const wasteTypeDist = {{ wastetype_dist|safe }};
+const materialDist  = {{ material_dist|safe }};
+const processDist   = {{ process_dist|safe }};
+
+makeDonut('strategyChart',  strategyDist,  COLORS);
+makeDonut('wasteTypeChart', wasteTypeDist, null);
+makeBar('materialChart', materialDist);
+makeBar('processChart',  processDist);
+</script>
+{% endblock %}

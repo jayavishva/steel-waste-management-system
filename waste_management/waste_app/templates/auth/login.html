@@ -1,0 +1,66 @@
+{% extends 'auth/auth_base.html' %}
+{% block title %}
+  Login
+{% endblock %}
+
+{% block auth_content %}
+  <h2>Welcome back 👋</h2>
+  <p class="subtitle">Sign in to your account to continue</p>
+
+  {% if form.errors %}
+    <div class="error-list">Invalid username or password. Please try again.</div>
+  {% endif %}
+
+  <form method="POST"
+    id="login-form"
+    action="{% url 'login' %}{% if request.GET.next %}
+      
+      ?next={{ request.GET.next }}
+    {% endif %}">
+    {% csrf_token %}
+
+    <div class="form-group">
+      <label class="form-label">Username</label>
+      <input type="text" name="username" class="form-control" placeholder="Enter your username" autofocus value="{{ form.username.value|default:'' }}" required />
+    </div>
+
+    <div class="form-group">
+    <label class="form-label">Password</label>
+
+    <div class="password-wrapper">
+        <input
+            type="password"
+            id="password"
+            name="password"
+            class="form-control"
+            placeholder="Enter your password"
+            required
+        >
+
+        <button type="button"
+                id="togglePassword"
+                class="toggle-eye">
+            <i class="fa-solid fa-eye"></i>
+        </button>
+    </div>
+</div>
+
+    <button type="submit" class="btn-submit">Sign In →</button>
+  </form>
+
+  <div class="auth-link">
+    Don't have an account? <a href="{% url 'register' %}">Create one</a>
+  </div>
+
+  <!--  <div style="margin-top:28px; padding-top:20px; border-top:1px solid #eee;">
+  <p style="font-size:.78rem; color:#aaa; text-align:center; margin-bottom:10px;">
+    REST API? Get a token via:
+  </p>
+  <code style="display:block; background:#f5f5f5; padding:10px 12px;
+               border-radius:6px; font-size:.75rem; color:#444; word-break:break-all;">
+    POST /api/auth/login/<br>
+    { "username": "...", "password": "..." }
+  </code>
+</div>  -->
+
+{% endblock %}

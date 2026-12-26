@@ -1,0 +1,144 @@
+{% extends 'base.html' %}
+{% block title %}Predict Strategy{% endblock %}
+{% block page_title %}Predict Waste Management Strategy{% endblock %}
+
+{% block content %}
+<div class="card" style="max-width:780px; margin:0 auto;">
+  <div class="card-title">🏭 Enter Production Details</div>
+  <p style="color:#666; font-size:.875rem; margin-bottom:20px;">
+    Fill in the production parameters below. The LDA model will predict the
+    optimal waste management strategy for your process.
+  </p>
+
+  {% if form.errors %}
+  <div class="alert alert-error">
+    ⚠️ Please correct the errors below before submitting.
+  </div>
+  {% endif %}
+
+  <form method="POST" action="{% url 'predict' %}">
+    {% csrf_token %}
+
+    <div class="form-grid">
+
+      <!-- Raw Material -->
+      <div class="form-group">
+        <label class="form-label">🪨 Raw Material</label>
+        <select name="raw_material" class="form-control" required>
+          <option value="">-- Select Material --</option>
+          <option value="Iron Ore"   {% if form.raw_material.value == "Iron Ore"    %}selected{% endif %}>Iron Ore</option>
+          <option value="Coal"       {% if form.raw_material.value == "Coal"        %}selected{% endif %}>Coal</option>
+          <option value="Limestone"  {% if form.raw_material.value == "Limestone"   %}selected{% endif %}>Limestone</option>
+          <option value="Steel Scrap"{% if form.raw_material.value == "Steel Scrap" %}selected{% endif %}>Steel Scrap</option>
+          <option value="Coke"       {% if form.raw_material.value == "Coke"        %}selected{% endif %}>Coke</option>
+        </select>
+      </div>
+
+      <!-- Production Process -->
+      <div class="form-group">
+        <label class="form-label">⚙️ Production Process</label>
+        <select name="production_process" class="form-control" required>
+          <option value="">-- Select Process --</option>
+          <option value="Melting"{% if form.production_process.value == "Melting" %}selected{% endif %}>Melting</option>
+          <option value="Casting"{% if form.production_process.value == "Casting" %}selected{% endif %}>Casting</option>
+          <option value="Rolling"{% if form.production_process.value == "Rolling" %}selected{% endif %}>Rolling</option>
+          <option value="Heating"{% if form.production_process.value == "Heating" %}selected{% endif %}>Heating</option>
+          <option value="Cutting"{% if form.production_process.value == "Cutting" %}selected{% endif %}>Cutting</option>
+        </select>
+      </div>
+
+      <!-- Material Quantity -->
+      <div class="form-group">
+        <label class="form-label">⚖️ Material Quantity (kg)</label>
+        <input type="number" name="material_quantity_kg" class="form-control"
+               min="200" max="2000" step="1" placeholder="200 – 2000"
+               value="{{ form.material_quantity_kg.value|default:'' }}" required>
+      </div>
+
+      <!-- Temperature -->
+      <div class="form-group">
+        <label class="form-label">🌡️ Temperature (°C)</label>
+        <input type="number" name="temperature_c" class="form-control"
+               min="300" max="1650" step="1" placeholder="300 – 1650"
+               value="{{ form.temperature_c.value|default:'' }}" required>
+      </div>
+
+      <!-- Production Time -->
+      <div class="form-group">
+        <label class="form-label">⏱️ Production Time (hours)</label>
+        <input type="number" name="production_time_hr" class="form-control"
+               min="0.5" max="12" step="0.1" placeholder="0.5 – 12"
+               value="{{ form.production_time_hr.value|default:'' }}" required>
+      </div>
+
+      <!-- Waste Type -->
+      <div class="form-group">
+        <label class="form-label">🗑️ Expected Waste Type</label>
+        <select name="waste_type" class="form-control" required>
+          <option value="">-- Select Waste Type --</option>
+          <option value="Slag"       {% if form.waste_type.value == "Slag"        %}selected{% endif %}>Slag</option>
+          <option value="Dust"       {% if form.waste_type.value == "Dust"        %}selected{% endif %}>Dust</option>
+          <option value="Scale"      {% if form.waste_type.value == "Scale"       %}selected{% endif %}>Scale</option>
+          <option value="Metal Scrap"{% if form.waste_type.value == "Metal Scrap" %}selected{% endif %}>Metal Scrap</option>
+          <option value="Ash"        {% if form.waste_type.value == "Ash"         %}selected{% endif %}>Ash</option>
+        </select>
+      </div>
+
+      <!-- Waste Quantity -->
+      <div class="form-group">
+        <label class="form-label">📦 Waste Quantity (kg)</label>
+        <input type="number" name="waste_quantity_kg" class="form-control"
+               min="1" step="0.01" placeholder="e.g. 150.5"
+               value="{{ form.waste_quantity_kg.value|default:'' }}" required>
+      </div>
+
+      <!-- Spacer -->
+      <div></div>
+
+      <!-- Hazardous -->
+      <div class="form-group">
+        <label class="form-label">⚠️ Waste Properties</label>
+        <div class="check-group">
+          <label class="check-item">
+            <input type="checkbox" name="hazardous"
+                   {% if form.hazardous.value %}checked{% endif %}>
+            Is Hazardous
+          </label>
+          <label class="check-item">
+            <input type="checkbox" name="recyclable"
+                   {% if form.recyclable.value %}checked{% endif %}>
+            Is Recyclable
+          </label>
+        </div>
+      </div>
+
+    </div><!-- /form-grid -->
+
+    <div style="margin-top:10px; display:flex; gap:14px; align-items:center;">
+      <button type="submit" class="btn btn-primary">
+        🔮 Predict Strategy
+      </button>
+      <a href="{% url 'dashboard' %}" class="btn btn-outline">← Back to Dashboard</a>
+    </div>
+  </form>
+</div>
+
+<!-- Model info card -->
+<div class="card" style="max-width:780px; margin:20px auto 0;">
+  <div class="card-title">ℹ️ About the Model</div>
+  <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; font-size:.85rem; color:#555;">
+    <div>
+      <b style="color:#2e7d32;">Algorithm</b><br>
+      Linear Discriminant Analysis (LDA)
+    </div>
+    <div>
+      <b style="color:#2e7d32;">Training Data</b><br>
+      1,000 steel industry records
+    </div>
+    <div>
+      <b style="color:#2e7d32;">Output Classes</b><br>
+      REDUCE · RECYCLE · REUSE · TREATMENT
+    </div>
+  </div>
+</div>
+{% endblock %}

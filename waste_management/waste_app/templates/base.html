@@ -1,0 +1,91 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      {% block title %}
+        SteelWasteAI — Waste Management
+      {% endblock %}
+    </title>
+    <link rel="stylesheet" href=" {% static 'css/style.css' %}" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <!-- ── mobile menu button ── -->
+    <button class="mobile-menu-btn">☰</button>
+    <!-- ── Sidebar overlay── -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <!-- ── Sidebar ── -->
+    <aside class="sidebar" id="sidebar">
+      <button class="sidebar-close">×</button>
+      <div class="sidebar-brand">
+        <a href="{% url 'dashboard' %}" style="text-decoration: none; color: inherit" class="brand-title">
+          <span class="brand-icon">♻</span>
+          <h1>SteelWasteAI</h1>
+        </a><small style="color: rgba(255, 255, 255, 0.65)" class="sm">Smarter Industry · Cleaner Tomorrow</small>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="{% url 'dashboard' %}" class="nav-item {% if request.resolver_match.url_name == 'dashboard' %}active{% endif %}"><span class="nav-icon">⌂</span> Dashboard</a>
+        <a href="{% url 'predict' %}" class="nav-item {% if request.resolver_match.url_name == 'predict' %}active{% endif %}"><span class="nav-icon">⚗</span> New Prediction</a>
+        <a href="{% url 'history' %}" class="nav-item {% if request.resolver_match.url_name == 'history' %}active{% endif %}"><span class="nav-icon">◷</span> History</a>
+        <a href="{% url 'analytics' %}" class="nav-item {% if request.resolver_match.url_name == 'analytics' %}active{% endif %}"><span class="nav-icon">▥</span> Analytics</a>
+        <a href="{% url 'profile' %}" class="nav-item {% if request.resolver_match.url_name == 'profile' %}active{% endif %}"><span class="nav-icon">●</span> Profile</a>
+        <a href="{% url 'logout' %}" class="nav-item"><span class="nav-icon">↪</span> Logout</a>
+      </nav>
+      <div class="sidebar-footer">
+        {% if user.is_authenticated %}
+          <div style="
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+          ">
+            <div style="
+              width: 32px;
+              height: 32px;
+              border-radius: 50%;
+              background: rgba(255, 255, 255, 0.25);
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              font-weight: 700;
+              color: white;
+            ">{{ user.first_name|first|upper|default:user.username|first|upper }}</div>
+            <div>
+              <div style="color: white; font-size: 0.8rem; font-weight: 600">{{ user.get_full_name|default:user.username }}</div>
+              <div style="color: rgba(255, 255, 255, 0.55); font-size: 0.7rem">{{ user.email }}</div>
+            </div>
+          </div>
+        {% endif %}Steel Industry · LDA Model<br />Trained on 1,000 records
+      </div>
+    </aside>
+
+    <!-- ── Main Content ── -->
+    <div class="main">
+      <div class="topbar">
+        <div style="display: flex; align-items: center; gap: 20px">
+          <h2>
+            {% block page_title %}
+              Dashboard
+            {% endblock %}
+          </h2>
+          <div class="desktop-links" style="display: flex; gap: 18px; font-size: 0.82rem">
+            <a href="{% url 'dashboard' %}" style="color: #3c4942; text-decoration: none">Home</a>
+            <a href="{% url 'predict' %}" style="color: #3c4942; text-decoration: none">Prediction</a>
+            <a href="{% url 'history' %}" style="color: #3c4942; text-decoration: none">History</a><a href="{% url 'analytics' %}" style="color: #3c4942; text-decoration: none">Analytics</a>
+          </div>
+        </div>
+        <span class="topbar-badge">♻️ Zero-Waste Initiative</span>
+      </div>
+      <div class="content">
+        {% block content %}
+
+        {% endblock %}
+      </div>
+    </div>
+
+    <script src="{% static 'js/side.js' %}"></script>
+  </body>
+</html>

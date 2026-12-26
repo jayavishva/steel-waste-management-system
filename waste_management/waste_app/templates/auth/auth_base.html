@@ -1,0 +1,303 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      {% block title %}
+        Auth
+      {% endblock %}— SteelWasteAI
+    </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      
+      body {
+        font-family: 'Segoe UI', sans-serif;
+        background: radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.35), transparent 25%), radial-gradient(circle at 90% 20%, rgba(0, 120, 55, 0.25), transparent 30%), linear-gradient(135deg, #e9f8ed, #bde5c7, #4caf68, #075b32);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 30px;
+        text-decoration: none;
+      }
+      .brand-icon {
+        width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+      
+        border-radius: 50%;
+        font-size: 40px;
+        color: #15bb6e;
+      }
+      .brand strong {
+        font: size 50px;
+        color: #fff;
+      }
+      .brand small {
+        display: block;
+        color: #fff;
+        font-size: 11px;
+      }
+      
+      .auth-wrapper {
+        display: flex;
+        width: 100%;
+        max-width: 900px;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      }
+      
+      /* Left panel */
+      .auth-left {
+        background: rgba(0, 91, 46, 0.72);
+        backdrop-filter: blur(12px);
+        padding: 48px 36px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        color: white;
+      }
+      .auth-left .logo {
+        font-size: 3rem;
+        margin-bottom: 16px;
+      }
+      .auth-left h1 {
+        font-size: 1.6rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      .auth-left p {
+        font-size: 0.9rem;
+        opacity: 0.85;
+        line-height: 1.6;
+      }
+      .feature-list {
+        margin-top: 28px;
+        list-style: none;
+      }
+      .feature-list li {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 0;
+        font-size: 0.875rem;
+        opacity: 0.9;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      }
+      .feature-list li:last-child {
+        border-bottom: none;
+      }
+      
+      /* Right panel */
+      .auth-right {
+        background: #ffffff;
+        padding: 48px 40px;
+        width: 420px;
+        flex-shrink: 0;
+      }
+      .auth-right h2 {
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: #1b5e20;
+        margin-bottom: 6px;
+      }
+      .auth-right .subtitle {
+        font-size: 0.85rem;
+        color: #888;
+        margin-bottom: 28px;
+      }
+      
+      /* Form */
+      .form-group {
+        margin-bottom: 16px;
+      }
+      .form-label {
+        display: block;
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 5px;
+      }
+      .form-control {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1.5px solid #ddd;
+        border-radius: 8px;
+        font-size: 0.9rem;
+        transition: border-color 0.2s, box-shadow 0.2s;
+        background: #fafafa;
+      }
+      .form-control:focus {
+        outline: none;
+        border-color: #2e7d32;
+        box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.12);
+        background: #fff;
+      }
+      .form-grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 14px;
+      }
+      
+      .btn-submit {
+        width: 100%;
+        padding: 12px;
+        background: linear-gradient(135deg, #2e7d32, #1b5e20);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 6px;
+        transition: opacity 0.2s, transform 0.1s;
+      }
+      .btn-submit:hover {
+        opacity: 0.9;
+        transform: translateY(-1px);
+      }
+      
+      .auth-link {
+        text-align: center;
+        margin-top: 18px;
+        font-size: 0.85rem;
+        color: #666;
+      }
+      .auth-link a {
+        color: #2e7d32;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      
+      .error-list {
+        background: #ffebee;
+        border-left: 4px solid #b71c1c;
+        border-radius: 6px;
+        padding: 10px 14px;
+        margin-bottom: 16px;
+        font-size: 0.82rem;
+        color: #b71c1c;
+      }
+      .error-list ul {
+        padding-left: 16px;
+      }
+      
+      .messages {
+        margin-bottom: 16px;
+      }
+      .msg {
+        padding: 10px 14px;
+        border-radius: 6px;
+        font-size: 0.83rem;
+        margin-bottom: 8px;
+      }
+      .msg-success {
+        background: #e8f5e9;
+        color: #2e7d32;
+      }
+      .msg-info {
+        background: #e3f2fd;
+        color: #1565c0;
+      }
+      .msg-error {
+        background: #ffebee;
+        color: #b71c1c;
+      }
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 50px;
+}
+
+.toggle-eye {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+    color: #555;
+
+    cursor: pointer;
+    z-index: 2;
+}
+
+.toggle-eye i {
+    display: inline-block;
+    font-size: 18px;
+    color: #555;
+}
+      @media (max-width: 700px) {
+        .auth-left {
+          display: none;
+        }
+        .auth-right {
+          width: 100%;
+          padding: 36px 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="auth-wrapper">
+      <!-- Left branding panel -->
+      <div class="auth-left">
+        <a class="brand" href="{% url 'home' %}"><span class="brand-icon">♻</span><span><strong>SteelWasteAI</strong><small>Smarter Industry · Cleaner Tomorrow</small></span></a>
+        <p>AI-powered waste strategy prediction for steel industry processes.</p>
+        <ul class="feature-list">
+          <li>🔮 LDA-based strategy prediction</li>
+          <li>♻️ REDUCE · RECYCLE · REUSE · TREATMENT</li>
+          <li>📊 Real-time analytics dashboard</li>
+          <li>🔌 REST API with JWT authentication</li>
+          <li>🗃️ Trained on 1,000 industry records</li>
+        </ul>
+      </div>
+
+      <!-- Right form panel -->
+      <div class="auth-right">
+        {% if messages %}
+          <div class="messages">
+            {% for msg in messages %}
+              <div class="msg msg-{{ msg.tags }}">{{ msg }}</div>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        {% block auth_content %}
+
+        {% endblock %}
+      </div>
+    </div>
+    <script src="{% static 'js/login.js' %}"></script>
+  </body>
+</html>

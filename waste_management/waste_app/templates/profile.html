@@ -1,0 +1,41 @@
+{% extends 'base.html' %}{% block title %}Profile —
+SteelWasteAI{% endblock %}{% block page_title %}Profile{% endblock %}{% block content %}
+<div class="profile-grid">
+  <div class="card profile-card">
+    <div class="avatar">{{ user.first_name|first|upper|default:user.username|first|upper }}</div>
+    <h2>{{ user.get_full_name|default:user.username }}</h2>
+    <p>@{{ user.username }}</p>
+    <span class="profile-role">SteelWasteAI User</span>
+  </div>
+  <div class="card">
+    <div class="card-title">Account Information</div>
+    <div class="profile-info">
+      <div>
+        <label>First Name</label>
+        <strong>{{ user.first_name|default:'Not provided' }}</strong>
+      </div>
+      <div>
+        <label>Last Name</label>
+        <strong>{% block title %}0</strong>
+      </div>
+      <div>
+        <label>Username</label>
+        <strong>{% block title %}1</strong>
+      </div>
+      <div>
+        <label>Email</label>
+        <strong>{% block title %}2</strong>
+      </div>
+      <div>
+        <label>Date Joined</label>
+        <strong>{% block title %}3</strong>
+      </div>
+      <div>
+        <label>Predictions</label>
+        <strong>{% block title %}4</strong>
+      </div>
+    </div>
+    <a class="btn btn-primary" href="{% block title %}5">Make a Prediction →</a>
+  </div>
+</div>
+{% endblock %}
